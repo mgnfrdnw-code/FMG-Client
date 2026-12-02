@@ -1,6 +1,6 @@
 # Third-party notices
 
-For FMG Launcher 1.7.0 / FMG Client 1.8.0.
+For FMG Launcher 1.7.1 / FMG Client 1.8.1.
 
 FMG Client works together with software and content made by other people. This file lists it, with
 its authors, licences and sources. None of it is made by FMG-PLUGINS and none of it is covered by the
