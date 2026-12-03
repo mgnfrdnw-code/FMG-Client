@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Version 1.8, 26 November 2026
+Version 1.9, 3 December 2026
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -7,8 +7,8 @@ which personal data is processed when FMG Client is used, for what purposes, on 
 for how long, and which rights you have. Part B is information that the law requires us to give you;
 you do not "agree" to it, and it applies whether or not you accept Part A.
 
-"FMG Client" or "the service" means the FMG Launcher (including its S.T.A.L.K.E.R. 2 tab and its
-Clips recorder), the FMG Client mod for Minecraft (including its beta builds and its builds for
+"FMG Client" or "the service" means the FMG Launcher (including its Clips recorder, its games and
+tabs for other games that are open only to invited testers), the FMG Client mod for Minecraft (including its beta builds and its builds for
 older Minecraft versions), the FMG Client installer, and the online services that belong to them,
 above all the FMG Cosmetics server. "We", "us" and "the provider" mean FMG-PLUGINS (section 1).
 "You" means the person using FMG Client.
@@ -56,8 +56,8 @@ PART A - TERMS OF SERVICE
 
 3. WHO MAY USE FMG CLIENT
 
-   a) You need your own legitimate copy of Minecraft: Java Edition and, for the S.T.A.L.K.E.R. 2
-      tab, your own copy of S.T.A.L.K.E.R. 2: Heart of Chornobyl.
+   a) You need your own legitimate copy of Minecraft: Java Edition and, for a tab for another game
+      (open only to invited testers), your own copy of that game.
    b) If you are a minor, you may use FMG Client only with the consent of a parent or legal
       guardian, who must read this document and agree to it on your behalf and who remains
       responsible for your use. If you are under 16, your parent or guardian must also decide
@@ -73,7 +73,7 @@ PART A - TERMS OF SERVICE
    a) You sign in with your own Microsoft account on Microsoft's own sign-in page. FMG Client never
       sees, stores or asks for your password, and nobody acting for FMG Client will ever ask you for
       it. A request for your password is never from us.
-   b) For the S.T.A.L.K.E.R. 2 tab you may link your own Steam account (on Steam's own page) and
+   b) On a tab for another game you may link your own Steam account (on Steam's own page) and
       your own Nexus Mods account (with your personal API key, stored encrypted on your PC). Every
       page that asks you to sign in to Steam or Nexus Mods, including pages displayed inside the
       launcher, is that service's own page; FMG Client does not read what you enter there.
@@ -167,16 +167,22 @@ PART A - TERMS OF SERVICE
       whether they are online. Messages can only be sent between friends, are limited in length and
       number, and are deleted after 30 days. Your status (online, away, do not disturb, invisible)
       and what you are doing (in the launcher; playing FMG Client, with its version and - for public
-      servers only - the server's name; playing S.T.A.L.K.E.R. 2) are shown to the people you choose
+      servers only - the server's name; playing a game from another tab) are shown to the people you choose
       in the settings: everyone who can see you, only your friends, or nobody. "Invisible" shows you
       as offline. You can block a player: they are removed from your friends and can no longer send
       you requests or messages. You can report a message or a player's name to the administrators;
-      a report includes a copy of the reported message. Messages must respect b).
+      a report includes a copy of the reported message. Messages must respect b). A message can be
+      a GIF: one found with the GIF search (section 23), a link to a GIF on a known GIF site, or a
+      GIF you upload yourself (at most 4 MB); the GIF is shown to the friend you send it to.
+      While you type a message, that friend sees "typing...".
    i) Discover. In FMG Client, the Discover tab shows the FMG Client players on the same Minecraft
       server - their names and, for members, the FMG+ badge. You are shown there unless you switch
       "Show me in Discover" off or are invisible.
-   j) Feedback Portal. FMG+ members can vote on posts written by the administrators and add a short
-      note. Administrators see who voted how and the notes.
+   j) Feedback Portal. Everyone can vote on posts written by the administrators and add a short
+      note. Administrators see who voted how and the notes. Dev Insights are for FMG+ members.
+   k) Warnings. Where a reported message or name breaches b), an administrator may send you a
+      written warning instead of or before another measure. It is shown to you in the launcher and
+      in the game until you confirm that you have read it.
 
 
 8. CLIPS: RECORDING AND SHARING
@@ -313,7 +319,9 @@ PART A - TERMS OF SERVICE
    a) FMG Client is a voluntary, free offering. We may change, limit, interrupt or discontinue the
       service or any part of it at any time and are not obliged to keep it available. Where it is
       reasonably possible, a planned discontinuation of the FMG Cosmetics server is announced in
-      the launcher in advance.
+      the launcher in advance. If an update causes problems, you can go back to an older version
+      of the launcher under Settings, and we may keep every launcher on a particular version until
+      the problem is fixed.
    b) You may end the Agreement at any time by ceasing to use FMG Client and uninstalling it. On
       request (section 1 c) we delete the data stored about you on the FMG Cosmetics server
       (section 25); your coins and items are lost when it is deleted.
@@ -464,6 +472,15 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       clips shared, months of FMG+; hours played only when telemetry is on). For it the server
       counts, per year, the friends you made, the messages you sent and the emotes you played. Only
       you see your REWIND. Legal basis: Art. 6 (1) (b) GDPR.
+   o) GIFs in messages (section 7 h). Data: the GIF a message carries (its address, or the GIF you
+      uploaded, stored with the time and who uploaded it). GIF searches are passed on by the server
+      to KLIPY (klipy.com) with your search words and an identifier made from your account by a
+      one-way hash (not your name or UUID); KLIPY answers with the GIFs found. Purpose: the GIF function you use. Legal basis: Art. 6 (1) (b) GDPR.
+   p) GeoSpotter. Data: your games (the places chosen for them, your guesses, scores, a stake and
+      the coins won or lost). The places are chosen by the server with Google's Street View
+      service; no data about you is sent to Google for this. Legal basis: Art. 6 (1) (b) GDPR.
+   q) Warnings (section 7 k). Data: the warning's text, who sent it, when, and whether you have
+      confirmed it. Legal basis: Art. 6 (1) (f) GDPR (protecting players, in particular minors).
 
 
 21. TELEMETRY ("SHARE TELEMETRY DATA")
@@ -477,15 +494,16 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       installed. The agreement screen says so, and you can switch it off, or on again, at any time
       under Settings > Launcher > Privacy. FMG Client works exactly the same with telemetry off.
    b) What is collected - and nothing else:
-      - About the installation: the versions of the FMG Launcher, the FMG Client mod, the
-        S.T.A.L.K.E.R. 2 tab, Minecraft and Fabric Loader; the Windows version, build and language
+      - About the installation: the versions of the FMG Launcher, the FMG Client mod, the tab
+        for another game, Minecraft and Fabric Loader; the Windows version, build and language
         setting; the processor model with its cores and threads; memory in whole gigabytes; the
         graphics card model, its video memory and its driver version; the size and scaling of your
         screens; the free space on the drive Minecraft is on; the launcher's settings (the memory
         given to the game, sounds and their volume, the live background, Streamer Mode, Discord
         status, automatic updates); the mods installed for Minecraft (their IDs and versions, and
-        whether they are enabled), how many texture packs are enabled and which shader; whether
-        S.T.A.L.K.E.R. 2 is installed, its build and branch; and how often FMG Client's features
+        whether they are enabled), how many texture packs are enabled and which shader; for invited
+        testers of a tab for another game, whether that game is installed, its build and branch;
+        and how often FMG Client's features
         are used (plain counts, for example how often Play was pressed or a tab was opened).
       - From the game (FMG Client notes these while you play): which of FMG Client's own mods are
         enabled; the Java version and the graphics driver Minecraft reports; the video settings
@@ -507,7 +525,7 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
         microphone were included - never the clip, the picture or the game's name); which emotes
         were played how often and how often the emote wheel was opened (counts); an import from
         other clients (which client, and how many servers, mods and packs were imported - no
-        names); which S.T.A.L.K.E.R. 2 build is started.
+        names); for invited testers, which build of the other game is started.
    c) What is never collected: chats or messages, what you type, keystrokes, screenshots and clips
       themselves, the content of your files, worlds or saves, passwords, sign-in tokens or keys,
       the details of your Microsoft, Steam, Nexus Mods or Discord accounts, your browsing history,
@@ -566,7 +584,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       obliges us to do so (Art. 6 (1) (c) GDPR) or where it is necessary to investigate a
       taken-over account or misuse and to establish, exercise or defend legal claims (Art. 6 (1)
       (f) GDPR).
-   e) There are no other recipients. Data is not sold and not passed on for advertising.
+   e) KLIPY receives your GIF search words with the identifier described in section 20 o), as an
+      independent controller; it may process them outside the European Economic Area.
+   f) There are no other recipients. Data is not sold and not passed on for advertising.
 
 
 23. SERVICES YOUR PC CONTACTS DIRECTLY
@@ -592,14 +612,20 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
      minutes while the launcher is open. No location is ever determined automatically.
    - e4mc: only while you host a world for friends. Your world's connection then runs through
      e4mc's relay (e4mc.link).
-   - Steam (Valve Corporation): on the S.T.A.L.K.E.R. 2 tab - linking your Steam account on
+   - Steam (Valve Corporation): on a tab for another game (invited testers only) - linking your Steam account on
      Steam's own page (the launcher receives only your public Steam ID and name), the game's
      public news, the Steam Workshop and the store page.
-   - Nexus Mods (Black Tree Gaming Ltd.): on the S.T.A.L.K.E.R. 2 tab - browsing, and, with your
+   - Nexus Mods (Black Tree Gaming Ltd.): on a tab for another game (invited testers only) - browsing, and, with your
      personal API key, installing mods. The key is sent only to Nexus Mods' own interface.
-   - Microsoft Edge WebView2 (Microsoft): displays Steam's and Nexus Mods' own pages inside the
-     launcher. What you enter on those pages goes to those services only; the launcher does not
+   - Microsoft Edge WebView2 (Microsoft): displays Steam's and Nexus Mods' own pages and the
+     GeoSpotter page inside the launcher. What you enter on those pages goes to those services only; the launcher does not
      read it.
+   - GIF sites (KLIPY, and GIF links from giphy.com, tenor.com, imgur.com or Discord): your PC loads
+     a GIF from the site it is on when it is shown in a chat. The GIF search itself runs through
+     the FMG Cosmetics server (section 20 o).
+   - Google Maps Platform (Google Ireland Limited / Google LLC): only while you play GeoSpotter.
+     The game's page, shown inside the launcher, loads Google's map and Street View pictures
+     directly from Google.
    - Public file hosts (litterbox.catbox.moe, 0x0.st): only when you share a clip by link and the
      FMG Cosmetics server's clip storage is not available (section 8 c).
    - Discord: Discord Rich Presence communicates only with the Discord application running on
@@ -620,8 +646,11 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    - Clips shared by link: 72 hours.
    - Live room: not stored.
    - Friend list, blocked players and FMG Friends settings: for as long as you use FMG Cosmetics.
-   - Messages between friends: 30 days. Status and activity: not stored.
-   - Reports: until they have been dealt with, then one year.
+   - Messages between friends, and GIFs you uploaded for them: 30 days. Status and activity: not
+     stored.
+   - Reports: 15 days.
+   - Warnings: until you have confirmed them, then 90 days.
+   - GeoSpotter games: 7 days (the coins they brought stay in your coin record).
    - FMG+ membership and its history: for as long as you use FMG Cosmetics. Feedback Portal votes
      and notes: until the post is deleted.
    - REWIND's yearly counts: until the end of the year they belong to.
@@ -709,6 +738,10 @@ rights and freedoms, or the processing serves to establish, exercise or defend l
       telemetry, see section 21 h).
    b) With your settings unchanged, the launcher adds itself to the start-up programs of your own
       Windows user account and runs in the notification area so that Clips is ready; both can be
-      switched off under Settings > Launcher.
-   c) This notice is updated when FMG Client or the law changes. The current version is shown in
+      switched off under Settings > Launcher. On a new installation this is on; an update never
+      switches it back on.
+   c) Uninstalling. The FMG Launcher can be removed in Windows' Settings (Apps). This removes the
+      launcher, its shortcuts, its start-up entry, its settings and the sign-in data it stores; your
+      worlds, mods, texture packs, screenshots, skins and clips stay where they are.
+   d) This notice is updated when FMG Client or the law changes. The current version is shown in
       the launcher and published with each release; its number and date are at the top.

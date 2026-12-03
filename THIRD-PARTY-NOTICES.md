@@ -1,6 +1,6 @@
 # Third-party notices
 
-For FMG Launcher 1.7.1 / FMG Client 1.8.1.
+For FMG Launcher 1.8.0 / FMG Client 1.9.0.
 
 FMG Client works together with software and content made by other people. This file lists it, with
 its authors, licences and sources. None of it is made by FMG-PLUGINS and none of it is covered by the
@@ -48,7 +48,7 @@ Legacy Fabric's, https://legacyfabric.net).
 
 ## 3. LZMA SDK (compiled into the launcher)
 
-The FMG Launcher opens .7z mod archives for the S.T.A.L.K.E.R. 2 tab with the C decoder of the
+The FMG Launcher opens .7z mod archives with the C decoder of the
 **LZMA SDK** by Igor Pavlov (https://www.7-zip.org/sdk.html, version 25.01), which its author placed
 in the **public domain**. Two small changes, both in 7zDec.c: PPMd-packed archives are read too,
 and PPMd settings longer than 5 bytes are accepted (as 7-Zip itself does).
@@ -85,8 +85,8 @@ published with the sources). It is not packed or compressed.
 
 ## 5. Microsoft WebView2 loader (carried in the installer)
 
-The launcher shows Steam's store page and Nexus Mods inside its own window with Microsoft Edge
-WebView2, which is part of Windows 10 and 11 (it is not carried). To reach it, the installer puts
+The launcher shows web pages inside its own window (GeoSpotter, and for invited testers the pages
+of Steam and Nexus Mods) with Microsoft Edge WebView2, which is part of Windows 10 and 11 (it is not carried). To reach it, the installer puts
 Microsoft's `WebView2Loader.dll` (version 1.0.2957.106, signed by Microsoft) next to
 `FMG Launcher.exe`. Without it the launcher opens those pages in your browser.
 
@@ -115,8 +115,7 @@ IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISI
 THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-- The pages shown belong to their sites (Valve's Steam store, Nexus Mods) and appear as those sites
-  serve them. Signing in there happens on the sites' own pages; the launcher does not read what is
+- The pages shown belong to their sites and appear as those sites serve them. Signing in there happens on the sites' own pages; the launcher does not read what is
   typed into them. Their sign-ins are kept in `<game folder>\launcher\webview`, the launcher's own
   browser profile - delete that folder to sign out everywhere at once.
 
@@ -190,11 +189,14 @@ settings file comes from FMG Client; the mod does not.
   them, under their own licences.
 - **Minecraft capes and skins:** the pictures of the capes your Minecraft account owns, and skins,
   come from Mojang (textures.minecraft.net) and belong to Mojang or to the players who made them.
-- **S.T.A.L.K.E.R. 2 tab:** the GSC Game World patch notes come from Steam's public news for the
-  game; the names, descriptions, pictures and numbers of Steam Workshop items come from Steam, and
-  those of Nexus Mods mods from Nexus Mods (https://www.nexusmods.com). They belong to GSC Game
-  World and to the mods' authors, are shown as served, and are not part of FMG Client. Mods you
-  install from the tab keep their authors' terms.
+- **Tabs for other games (invited testers only):** news, Steam Workshop items and Nexus Mods mods
+  (https://www.nexusmods.com) are shown as Steam and Nexus Mods serve them; they belong to the
+  game's makers and to the mods' authors and are not part of FMG Client. Mods installed there keep
+  their authors' terms.
+- **GIFs:** GIFs found with the GIF search come from KLIPY (https://klipy.com, "Powered by KLIPY")
+  and GIF links from the sites they are on; they belong to their creators and are shown as served.
+- **GeoSpotter:** the map and the Street View pictures are Google Maps Platform content, shown by
+  Google's own map with Google's attribution (Map data and imagery (C) Google and its providers).
 - **Server lists (Discover):** server names and addresses are listed as their operators publish
   them; the servers are not operated by or associated with FMG-PLUGINS.
 
@@ -300,7 +302,6 @@ THE SOFTWARE.
 Minecraft itself is not included and is not handed out by FMG Client: you need your own copy of
 Minecraft: Java Edition, and the game's files are downloaded from Mojang's servers with your own
 account. Fabric Loader (apart from its version file, section 2) and its libraries come from
-Fabric's official servers. S.T.A.L.K.E.R. 2 is not included either: you need your own copy of the
-game.
+Fabric's official servers. Other games are not included either: you need your own copy of them.
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.

@@ -1,5 +1,5 @@
 FMG Client License
-Version 1.8, 13 November 2026
+Version 1.9, 3 December 2026
 
 Copyright (c) 2026 FMG-PLUGINS. All rights reserved.
 
@@ -18,7 +18,7 @@ them carefully.
 
    a) "The Software" means FMG Client in every form in which we make it available: the FMG Client
       mod for Minecraft (including beta builds and builds for older Minecraft versions), the FMG
-      Launcher (including its S.T.A.L.K.E.R. 2 tab and its Clips recorder), the FMG Client
+      Launcher (including its Clips recorder, its games and its tabs for other games), the FMG Client
       installer, the software of the FMG Cosmetics server, and everything that belongs to them and
       was created for them: program code, cosmetic, emote and pet designs, models, artwork,
       backgrounds, sounds made for FMG Client, texts, the name "FMG Client" and its logo.
@@ -104,7 +104,7 @@ them carefully.
    e) Hosting a world (Open to LAN with hosting on) runs the e4mc mod. While you host, your
       world's connection runs through e4mc's relay (e4mc.link) so that friends can join with the
       address it gives you. Nothing is hosted while your world is not open.
-   f) The S.T.A.L.K.E.R. 2 tab.
+   f) Tabs for other games (open only to invited testers).
       - Steam: you link your account on Steam's own page in your browser. The launcher never
         receives your Steam password; it receives your public Steam ID, has Steam confirm it, and
         keeps it and your public Steam name on your PC to check whether the copy of the game on
@@ -191,7 +191,7 @@ them carefully.
       without undue delay (THIRD-PARTY-NOTICES.md, "For rights holders").
 
 
-7. MINECRAFT AND S.T.A.L.K.E.R. 2; TRADEMARKS
+7. MINECRAFT AND OTHER GAMES; TRADEMARKS
 
    NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
@@ -200,11 +200,11 @@ them carefully.
    part of Minecraft itself; the game's files are downloaded from Mojang's servers to your PC with
    your own account.
 
-   The S.T.A.L.K.E.R. 2 tab is not an official S.T.A.L.K.E.R. 2 product and is not approved by or
-   associated with GSC Game World, Valve (Steam), Nexus Mods or Discord. "S.T.A.L.K.E.R. 2: Heart
-   of Chornobyl" is a trademark of GSC Game World. You need your own copy of the game; the Software
-   does not contain or distribute any part of it. Patch notes, mod names, descriptions and pictures
-   displayed on the tab belong to their owners.
+   A tab for another game is not an official product of that game and is not approved by or
+   associated with its maker, Valve (Steam), Nexus Mods or Discord. You need your own copy of the
+   game; the Software does not contain or distribute any part of it. Patch notes, mod names,
+   descriptions and pictures displayed on such a tab belong to their owners. GeoSpotter is not
+   associated with GeoGuessr; its map and Street View pictures are Google's.
 
    All other product names, game names and names of emotes that refer to games, works or people
    are used only to describe what they refer to; they belong to their respective owners, and no
