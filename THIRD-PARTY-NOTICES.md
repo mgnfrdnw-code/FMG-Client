@@ -1,6 +1,6 @@
 # Third-party notices
 
-For FMG Launcher 1.9.1 / FMG Client 1.8.3.
+For FMG Launcher 1.8.0 / FMG Client 1.8.0.
 
 FMG Client works together with software and content made by other people. This file lists it, with
 its authors, licences and sources. None of it is made by FMG-PLUGINS and none of it is covered by the
@@ -195,8 +195,10 @@ settings file comes from FMG Client; the mod does not.
   their authors' terms.
 - **GIFs:** GIFs found with the GIF search come from KLIPY (https://klipy.com, "Powered by KLIPY")
   and GIF links from the sites they are on; they belong to their creators and are shown as served.
-- **GeoSpotter:** the map and the Street View pictures are Google Maps Platform content, shown by
-  Google's own map with Google's attribution (Map data and imagery (C) Google and its providers).
+- **GeoSpotter:** the street photos come from Mapillary (https://www.mapillary.com) and belong to
+  the people who took them (CC BY-SA 4.0); the map is OpenStreetMap (data (C) OpenStreetMap
+  contributors, ODbL). Both are shown with their attribution. The page uses Leaflet (BSD-2-Clause)
+  and MapillaryJS (MIT), loaded from unpkg.com.
 - **Server lists (Discover):** server names and addresses are listed as their operators publish
   them; the servers are not operated by or associated with FMG-PLUGINS.
 

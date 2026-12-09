@@ -477,8 +477,8 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       to KLIPY (klipy.com) with your search words and an identifier made from your account by a
       one-way hash (not your name or UUID); KLIPY answers with the GIFs found. Purpose: the GIF function you use. Legal basis: Art. 6 (1) (b) GDPR.
    p) GeoSpotter. Data: your games (the places chosen for them, your guesses, scores, a stake and
-      the coins won or lost). The places are chosen by the server with Google's Street View
-      service; no data about you is sent to Google for this. Legal basis: Art. 6 (1) (b) GDPR.
+      the coins won or lost). The places are chosen by the server from Mapillary's public
+      street photos; no data about you is sent to Mapillary for this. Legal basis: Art. 6 (1) (b) GDPR.
    q) Warnings (section 7 k). Data: the warning's text, who sent it, when, and whether you have
       confirmed it. Legal basis: Art. 6 (1) (f) GDPR (protecting players, in particular minors).
 
@@ -623,9 +623,10 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    - GIF sites (KLIPY, and GIF links from giphy.com, tenor.com, imgur.com or Discord): your PC loads
      a GIF from the site it is on when it is shown in a chat. The GIF search itself runs through
      the FMG Cosmetics server (section 20 o).
-   - Google Maps Platform (Google Ireland Limited / Google LLC): only while you play GeoSpotter.
-     The game's page, shown inside the launcher, loads Google's map and Street View pictures
-     directly from Google.
+   - Mapillary (Meta Platforms Ireland Limited / Meta Platforms, Inc.), OpenStreetMap (OpenStreetMap
+     Foundation) and unpkg.com: only while you play GeoSpotter. The game's page, shown inside the
+     launcher, loads the street photos from Mapillary, the map from OpenStreetMap and the viewer's
+     code from unpkg.com, directly from them.
    - Public file hosts (litterbox.catbox.moe, 0x0.st): only when you share a clip by link and the
      FMG Cosmetics server's clip storage is not available (section 8 c).
    - Discord: Discord Rich Presence communicates only with the Discord application running on
