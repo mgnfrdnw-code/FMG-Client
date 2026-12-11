@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Version 1.9, 3 December 2026
+Version 1.10, 11 December 2026
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -209,6 +209,11 @@ PART A - TERMS OF SERVICE
       sharing clips; every upload is recorded in the security log (section 20 e).
    e) Music and other protected works in a clip remain subject to the rights of their owners. You
       are responsible for having the rights needed to share what your clip contains.
+   f) Importing clips. When you use "Import clips", the launcher looks on your PC for clips made
+      with other apps (Medal, NVIDIA, AMD, Xbox Game Bar, Outplayed, SteelSeries Moments, OBS and
+      Discord) in their usual folders, and reads Medal's clip list on your PC to keep the names you
+      gave your clips. Only the clips of the apps you pick are copied into your clips folder. This
+      happens on your PC only; nothing is sent anywhere.
 
 
 9. SOFTWARE, CONTENT AND SERVICES OF THIRD PARTIES
@@ -623,10 +628,10 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    - GIF sites (KLIPY, and GIF links from giphy.com, tenor.com, imgur.com or Discord): your PC loads
      a GIF from the site it is on when it is shown in a chat. The GIF search itself runs through
      the FMG Cosmetics server (section 20 o).
-   - Mapillary (Meta Platforms Ireland Limited / Meta Platforms, Inc.), OpenStreetMap (OpenStreetMap
-     Foundation) and unpkg.com: only while you play GeoSpotter. The game's page, shown inside the
-     launcher, loads the street photos from Mapillary, the map from OpenStreetMap and the viewer's
-     code from unpkg.com, directly from them.
+   - Mapillary (Meta Platforms Ireland Limited / Meta Platforms, Inc.), OpenFreeMap
+     (tiles.openfreemap.org) and unpkg.com: only while you play GeoSpotter. The game's page, shown
+     inside the launcher, loads the street photos from Mapillary, the map from OpenFreeMap and the
+     viewer's code from unpkg.com, directly from them.
    - Public file hosts (litterbox.catbox.moe, 0x0.st): only when you share a clip by link and the
      FMG Cosmetics server's clip storage is not available (section 8 c).
    - Discord: Discord Rich Presence communicates only with the Discord application running on
