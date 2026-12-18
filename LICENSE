@@ -1,117 +1,298 @@
 FMG Client License
-Version 1.9, 3 December 2026
+Version 2.0, 18 December 2026
 
 Copyright (c) 2026 FMG-PLUGINS. All rights reserved.
 
-This License sets out what you may and may not do with FMG Client as software. The FMG Client Terms
-of Service and Privacy Notice (TERMS-OF-SERVICE.md, also shown in the launcher; "the Terms") govern
-taking part in the online service and explain how personal data is handled. The License and Part A
-of the Terms together form one agreement between you and FMG-PLUGINS ("the Agreement"). You accept
-both on the launcher's agreement screen before you use the launcher - again at every installation
-or reinstallation and with every new version of the FMG Launcher.
+This License sets out, completely and conclusively, what you may and may not do with FMG Client as
+software, and with everything that belongs to it. The FMG Client Terms of Service and Privacy Notice
+(TERMS-OF-SERVICE.md, also shown in the launcher; "the Terms") govern taking part in the online
+service and explain how personal data is handled. This License and Part A of the Terms together form
+one agreement between you and FMG-PLUGINS ("the Agreement"). You accept both on the launcher's
+agreement screen before you use the launcher - again at every installation or reinstallation and
+with every new version of the FMG Launcher. If you do not accept this License, you are not permitted
+to install, run, copy or otherwise use the Software.
 
-Sections 9 to 11 describe the extent of our responsibility for a free hobby project. Please read
-them carefully.
+The Software is made available free of charge, but it is not free software and it is not open
+source. It is licensed to you, not sold, and only to the extent expressly set out below. Everything
+this License does not expressly permit is not permitted.
 
-
-1. DEFINITIONS AND OWNERSHIP
-
-   a) "The Software" means FMG Client in every form in which we make it available: the FMG Client
-      mod for Minecraft (including beta builds and builds for older Minecraft versions), the FMG
-      Launcher (including its Clips recorder, its games and its tabs for other games), the FMG Client
-      installer, the software of the FMG Cosmetics server, and everything that belongs to them and
-      was created for them: program code, cosmetic, emote and pet designs, models, artwork,
-      backgrounds, sounds made for FMG Client, texts, the name "FMG Client" and its logo.
-   b) "We", "us" and "FMG-PLUGINS" mean the provider named in section 1 of the Terms. "You" means
-      the person using the Software.
-   c) The Software is protected by copyright and other intellectual property laws. It is licensed,
-      not sold. All rights that this License does not expressly grant to you remain with the
-      provider, FMG-PLUGINS.
-   d) "Third-party components" are the works of other people that are delivered with the Software
-      or downloaded by it (section 6). They are not part of "the Software" as defined here.
+Sections 14 to 16 describe the extent of our responsibility for a free hobby project. Section 4
+lists in detail what you may not do. Please read them carefully.
 
 
-2. WHAT YOU MAY DO
+1. DEFINITIONS
 
-   Subject to your compliance with the Agreement, FMG-PLUGINS grants you a personal, non-exclusive,
-   non-transferable, revocable licence, free of charge, to:
+   a) "The Software" means FMG Client in every form, version and edition in which we make it
+      available, now or in future, in particular: the FMG Client mod for Minecraft (including beta
+      builds, builds for newer and older Minecraft versions and builds for Legacy Fabric), the FMG
+      Launcher (including its Clips recorder, its games, its event games, its achievements, its FMG
+      Friends and FMG+ pages and its tabs for other games), the FMG Client installer, the companion
+      programs delivered with them (for example the audio helper), the software of the FMG Cosmetics
+      server, and all updates, patches, hotfixes and add-ons to any of these.
+   b) "The Assets" means everything that was created for the Software and is delivered with it,
+      displayed by it or downloaded by it from our servers, in particular: cosmetics, capes, wings,
+      halos, horns, hand effects, shields, banner designs, badges, pets, emotes, emote animations
+      and the animation data and engine behind them, 3D models, pixel art, icons, flags, fonts and
+      glyph sets drawn for the Software, backgrounds and their animations, sounds and music made for
+      the Software, the event games and their levels and artwork, user interface designs, layouts
+      and the overall look and feel, texts, patch notes, and the structure, sequence and
+      organisation of all of these.
+   c) "The Brand Features" means the names "FMG Client", "FMG Launcher", "FMG Clips", "FMG
+      Cosmetics", "FMG Friends", "FMG+", "FMG-PLUGINS", "GeoSpotter" and "REWIND" as used in the
+      Software, the FMG logo, the FMG+ badges and any other name, logo or mark we use for the
+      Software, and anything confusingly similar to them.
+   d) "The Online Service" means the FMG Cosmetics server and every other server, interface (API),
+      live room, file store or download location that we operate for the Software.
+   e) "Official Channels" means the releases page at
+      https://github.com/mgnfrdnw-code/FMG-Client/releases, the repository it belongs to, and the
+      FMG Launcher's own updater.
+   f) "Distribute" means to make the Software, the Assets or any part of them available to anyone
+      else in any way, for example by uploading, mirroring, re-hosting, attaching, sending, file
+      sharing, streaming the files, bundling, pre-installing or making them available for download,
+      in each case whether changed or unchanged, complete or in part, free of charge or not.
+   g) "Derivative Work" means anything that is based on, derived from, contains, imitates or is
+      adapted from the Software or the Assets or a substantial part of them, including translations,
+      ports, re-implementations, recreations, adaptations, conversions into another format, resource
+      packs, texture packs, mods, plugins, launchers, clients, servers and data packs.
+   h) "Commercial Use" means any use that is intended for or directed towards commercial advantage
+      or monetary compensation, directly or indirectly, including selling, renting, licensing,
+      charging for access or installation, using the Software as part of a paid product or service,
+      and placing advertisements around or within copies of it. Section 5 sets out the exceptions
+      for content creators.
+   i) "Third-party components" means the works of other people that are delivered with the Software
+      or downloaded by it (section 10). They are not part of "the Software" or "the Assets" as
+      defined here.
+   j) "We", "us" and "FMG-PLUGINS" mean the provider named in section 1 of the Terms. "You" means
+      the natural person who uses the Software. Where this License says "including" or "for
+      example", the list that follows is not exhaustive.
 
-   a) download the Software from its official sources - the releases page at
-      https://github.com/mgnfrdnw-code/FMG-Client/releases and the FMG Launcher's own updater;
-   b) install it and run it on computers you own or control, for your own personal, non-commercial
-      use;
+
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+
+   a) The Software, the Assets and the Brand Features are protected by copyright, design, trademark,
+      unfair competition and other intellectual property laws and by international treaties. All
+      rights, title and interest in them, including all copyrights, rights in computer programs,
+      rights in designs and in databases, remain exclusively with FMG-PLUGINS.
+   b) No right is transferred to you. You receive only the limited, revocable permission in
+      section 3. All rights that this License does not expressly grant to you are reserved, whether they
+      exist now or arise in future, and whether or not they are known today.
+   c) No permission is granted by implication, by estoppel, by conduct, because something is
+      technically possible, or because we did not object to an earlier breach. Our tolerating a
+      particular use in an individual case does not permit it for you or for anyone else and does
+      not waive our rights.
+   d) Where we make parts of the source code, data formats or documentation visible, for example in
+      error reports, examples, issues or release files, this is for information only and grants no
+      licence to use them beyond this License.
+
+
+3. WHAT YOU MAY DO
+
+   Subject to your continuing compliance with the Agreement, FMG-PLUGINS grants you a personal,
+   non-exclusive, non-transferable, non-sublicensable, revocable licence, free of charge and limited
+   to the duration of the Agreement, to:
+
+   a) download the Software exclusively from the Official Channels;
+   b) install it and run it on computers you own or lawfully control, for your own personal, private
+      and non-commercial use, in the way and for the purposes for which it is intended;
    c) make the copies that are technically necessary for this, and one backup copy;
-   d) share the link to the official releases page with anyone.
+   d) display, wear and use the Assets inside the Software in the way the Software provides for, for
+      example wearing a cosmetic in the game or playing an emote;
+   e) share the link to the official releases page with anyone;
+   f) create and publish content that shows the Software in use, as set out in section 5.
+
+   This licence does not include a right to receive updates, support or access to the Online
+   Service; access to the Online Service is governed by the Terms.
 
 
-3. WHAT YOU MAY NOT DO
+4. WHAT YOU MAY NOT DO
 
-   Unless FMG-PLUGINS has given you permission in writing (for example by e-mail), or mandatory
-   law allows it regardless of what a licence says, you may not:
+   Unless FMG-PLUGINS has given you its prior permission in writing (e-mail is sufficient), or
+   mandatory law allows it regardless of what a licence says ("Mandatory rights" at the end of this
+   section), you may not, and you may not allow, help, instruct or commission anyone else to:
 
-   a) distribute the Software: upload, mirror, re-host, publish or otherwise pass on copies of it,
-      changed or unchanged, or include it in a modpack, launcher, installer or other product.
-      Share the official link instead;
-   b) sell, rent, lend or sublicense the Software, access to it or anything in it, or otherwise
-      use it commercially;
-   c) modify, translate, decompile, disassemble or reverse engineer the Software or create works
-      derived from it. Rights you have under mandatory law - in particular under Sections 69d and
-      69e of the German Copyright Act (Urheberrechtsgesetz) and the corresponding law of your
-      country - remain unaffected;
-   d) remove, alter or obscure a copyright notice, this License, the Terms or the third-party
-      notices;
-   e) use the name "FMG Client", its logo or its designs for anything other than referring to the
-      Software, or in a way that suggests that something comes from or is approved by FMG-PLUGINS;
-   f) circumvent technical protections of the Software or of the FMG Cosmetics server, or use the
-      Software in a way section 5 of the Terms prohibits.
+   Copying and distribution
 
-   Requests for permission: mgn.frd.nw@gmail.com.
+   a) Distribute the Software or the Assets, or include them in a modpack, launcher, installer,
+      client, server, archive, collection, disk image, app store, package manager or other product
+      or service. Share the link to the official releases page instead. This also applies to older
+      versions, beta versions, single files, the installer's parts and the files the Software
+      downloads.
+   b) make the Software available over a network for use by others, run it as a service for others,
+      or install it on computers of other people for them, including as a paid or unpaid
+      "installation service";
+   c) obtain or use the Software from any source other than the Official Channels, or use a copy
+      that you know or should know was altered by someone else.
+
+   Changes and derivative works
+
+   d) modify, adapt, translate, patch, hex-edit, repack, re-sign, inject code into or otherwise
+      change the Software, its files, its resources or its update and integrity checks, or create
+      Derivative Works, including "cracked", "unlocked", "premium" or "cheat" versions and versions
+      in which cosmetics, coins, FMG+ benefits or other features are unlocked without the Online
+      Service;
+   e) recreate, imitate or clone the Software, the Assets or a substantial part of them in another
+      mod, client, launcher, plugin, server, resource pack, data pack, game or program, including by
+      re-drawing, re-modelling, re-animating, tracing or re-recording them, and including recreating
+      the look and feel of the launcher or the in-game screens;
+   f) extract, rip, decrypt, dump or export the Assets or other content from the Software, its
+      files, its memory, its network traffic or the Online Service, for example cosmetic, pet or
+      emote models and animations, art, sounds, fonts or texts, or use them outside the Software for
+      any purpose.
+
+   Reverse engineering
+
+   g) decompile, disassemble, decrypt, reverse engineer or otherwise attempt to derive the source
+      code, the algorithms, the network protocol, the data formats or the structure of the Software
+      or of the Online Service, or create works based on what was learned in this way. "Mandatory
+      rights" at the end of this section remains unaffected.
+
+   The Online Service, coins and items
+
+   h) access or use the Online Service other than through the unmodified Software, in particular
+      with your own or third-party programs, scripts, bots, macros, automated tools, emulators or
+      modified clients; send requests to its interfaces that the Software would not send; scrape,
+      crawl, index or mirror it; probe, scan or test it for weaknesses or load; overload it; or
+      interfere with its operation, its security or other players' use of it;
+   i) obtain coins, items, perks, achievements, rewards, FMG+ benefits or other advantages in a way
+      the Software does not intend, for example by exploiting errors, using several accounts,
+      sending false or manipulated data (including telemetry), automating games or manipulating
+      results; buy, sell, trade, rent, lend or transfer accounts, coins or items for money or
+      anything of value; or offer or advertise any of this. If you find an error that could be used
+      in this way, report it to us instead of using it;
+   j) circumvent, disable or interfere with a ban, a restriction, a moderation measure, a rate
+      limit, a sign-in requirement, a licence or agreement screen, the update mechanism, an
+      integrity check or any other technical or organisational protection of the Software or of the
+      Online Service.
+
+   Brand, impersonation and commercial use
+
+   k) use the Brand Features for anything other than factually referring to the Software; register
+      or use domain names, account names, server names, product names or social media handles that
+      contain them or are confusingly similar; or present anything in a way that suggests that it
+      comes from, is affiliated with, is supported by or is approved by FMG-PLUGINS, or impersonate
+      us or our administrators;
+   l) use the Software, the Assets or access to them commercially, including selling, renting,
+      leasing, lending, sublicensing or charging for them, for access to them or for installing
+      them, offering them as part of a paid membership, bundle or service, or placing them behind a
+      paywall, a "link shortener" with advertising, a survey or a donation requirement. Section 5
+      remains unaffected.
+
+   Data mining and machine learning
+
+   m) use the Software, the Assets or content of the Online Service to develop, train, fine-tune,
+      test or improve artificial intelligence or machine learning models or systems, or include them
+      in data sets, or carry out text and data mining with them. FMG-PLUGINS expressly reserves the
+      use of the Software and the Assets for text and data mining within the meaning of Section
+      44b(3) of the German Copyright Act and Article 4(3) of Directive (EU) 2019/790. This
+      reservation also applies to the files published on the Official Channels.
+
+   Notices and unlawful use
+
+   n) remove, alter, obscure or hide a copyright notice, trademark, this License, the Terms, the
+      third-party notices, the agreement screen, a credit or an attribution, in the Software or in
+      anything you are permitted to publish;
+   o) use the Software or the Assets in a way that breaches the Terms (in particular section 5 of
+      the Terms), the rules of a server you play on, the rights of others or applicable law,
+      including to harass, threaten, deceive or harm others, to spread malware or to obtain other
+      people's data or accounts;
+   p) export or re-export the Software in breach of applicable export control or sanctions law.
+
+   Mandatory rights. Nothing in this section restricts acts that mandatory law permits without the
+   consent of the rights holder and that cannot be excluded by contract. This applies in particular
+   to the acts permitted by Sections 69d and 69e of the German Copyright Act (Urheberrechtsgesetz) -
+   such as making a backup copy, observing, studying or testing the functioning of the program while
+   using it as permitted, and decompiling to achieve the interoperability of an independently
+   created program within the narrow limits of Section 69e - and to the corresponding provisions of
+   the law of your country. Information obtained under those provisions may be used only within the
+   limits the law sets.
+
+   The permissions in section 3 are limited by this section in every case. Requests for permission:
+   mgn.frd.nw@gmail.com. A permission is valid only if it is given in writing by FMG-PLUGINS, names
+   the person who receives it and describes the use permitted; it may be limited, made subject to
+   conditions and revoked for good cause.
 
 
-4. COINS AND ITEMS
+5. VIDEOS, STREAMS, SCREENSHOTS AND REVIEWS
 
-   Coins, cosmetics, emotes, pets, badges and perks have no monetary value, cannot be bought with
-   or exchanged for money, and are not your property; you receive only the limited permission to
-   use them that section 6 of the Terms describes. Designs, models, animations and sounds of items
-   are part of the Software and remain ours; pictures you upload remain yours (Terms, section 7).
+   a) You may record, stream and publish videos, streams, screenshots and clips that show the
+      Software in use, and you may describe and review it, also on monetised channels (for example
+      with platform advertising, channel memberships or donations), provided that:
+      - the content shows the Software being used and does not mainly consist of the Assets taken
+        out of the Software (for example a collection of extracted models or sounds);
+      - you do not Distribute the Software or the Assets, or link to any copy other than the
+        official releases page;
+      - you do not suggest that FMG-PLUGINS sponsors, endorses or is affiliated with you or your
+        content, unless we have agreed to this in writing; and
+      - your content does not breach section 4 or the Terms (for example by showing how to
+        circumvent protections or how to cheat).
+   b) Short quotations and screenshots for reporting, criticism, review, teaching and similar
+      purposes are permitted within the limits of the statutory exceptions, with a reference to FMG
+      Client.
+   c) We may ask you to remove or change content that breaches this section; you will comply without
+      undue delay.
 
 
-5. WHAT THE SOFTWARE DOES ON YOUR PC
+6. FEEDBACK, SUGGESTIONS AND REPORTS
 
-   This section describes the functions of the Software that affect your PC, so that you can
-   decide whether to use them. Which personal data is processed, on which legal basis and for how
-   long is set out in Part B of the Terms (the Privacy Notice), which prevails where it is more
-   specific.
+   If you send us ideas, suggestions, feedback, votes, notes, bug reports or designs for the
+   Software (for example in the Feedback Portal, in an issue or by e-mail), you give us, free of
+   charge and without any obligation, a non-exclusive, worldwide, perpetual and irrevocable right to
+   use, change, implement and publish them, alone or together with other material, without naming
+   you and without payment. You remain free to use your own ideas. This does not apply to content
+   you upload for your own use (section 7 of the Terms).
+
+
+7. COINS AND ITEMS
+
+   Coins, cosmetics, hand effects, emotes, pets, badges, perks, achievements and other items have no
+   monetary value, cannot be bought with or exchanged for money, and are not your property; you
+   receive only the limited, revocable permission to use them inside the Software that section 6 of
+   the Terms describes. Designs, models, animations and sounds of items are part of the Assets and
+   remain ours; pictures you upload remain yours (Terms, section 7).
+
+
+8. WHAT THE SOFTWARE DOES ON YOUR PC
+
+   This section describes the functions of the Software that affect your PC, so that you can decide
+   whether to use them. Which personal data is processed, on which legal basis and for how long is
+   set out in Part B of the Terms (the Privacy Notice), which prevails where it is more specific.
 
    a) Sign-in. You sign in on Microsoft's own page; the launcher never receives your Microsoft
       password. Sign-in tokens are sent only to Microsoft and Mojang. Signing in to the FMG
       Cosmetics server transmits the public certificate Mojang issues for your account and a
       signature made with it, which proves which Minecraft account you use. Where you use more than
-      one Microsoft account, each account's sign-in is stored on your PC, encrypted with Windows
-      for your Windows user account.
+      one Microsoft account, each account's sign-in is stored on your PC, encrypted with Windows for
+      your Windows user account.
    b) Skins and capes. Wearing one of your Minecraft capes and changing your skin (the Skin Locker,
       in the launcher and in the game) is done with Mojang directly, as in the official launcher.
       Your skins are kept in the skins folder next to the game on your PC.
-   c) Mods installed for you. At the first start of a Minecraft version, the launcher downloads
-      the mods FMG Client relies on by default (currently performance mods) from Modrinth's
-      servers, checks each file against the version FMG Client was tested with, and places it in
-      the game's mods folder; a shader loader is downloaded when you first switch a shader on, and
-      e4mc when you first host a world. Mods already in your mods folder are not removed.
-   d) Weather. The weather on the Play page's background is looked up only if you enter a town
-      under Settings. The launcher then sends that name to Open-Meteo once to find the place, and
-      afterwards only the place's coordinates, about every 20 minutes while it is open. No location
-      is ever determined automatically. Day and night are calculated on your PC.
-   e) Hosting a world (Open to LAN with hosting on) runs the e4mc mod. While you host, your
-      world's connection runs through e4mc's relay (e4mc.link) so that friends can join with the
-      address it gives you. Nothing is hosted while your world is not open.
+   c) Mods installed for you. At the first start of a Minecraft version, the launcher downloads the
+      mods FMG Client relies on by default (currently performance mods) from Modrinth's servers,
+      checks each file against the version FMG Client was tested with, and places it in the game's
+      mods folder; a shader loader is downloaded when you first switch a shader on, and e4mc when
+      you first host a world. Mods already in your mods folder are not removed. Each Minecraft
+      version FMG Client offers (including the Minecraft 26.4 beta) uses its own folder inside the
+      FMGClient folder.
+   d) Weather and weather warnings. The weather on the Play page's background is looked up only if
+      you enter a town under Settings. The launcher then sends that name to Open-Meteo once to find
+      the place, and afterwards only the place's coordinates, about every 20 minutes while it is
+      open. If the town is in Germany or the United States and "Warn me about dangerous weather" is
+      on, the launcher also asks the Deutscher Wetterdienst or the US National Weather Service, with
+      the same coordinates, for official warnings for that place. No location is ever determined
+      automatically. Day and night are calculated on your PC. Warnings shown by the Software are for
+      information only; section 9 d) of the Terms applies.
+   e) Hosting a world (Open to LAN with hosting on) runs the e4mc mod. While you host, your world's
+      connection runs through e4mc's relay (e4mc.link) so that friends can join with the address it
+      gives you. If "Friends can join my worlds" is on, friends see a Join World button that passes
+      this address to their own game. Nothing is hosted while your world is not open.
    f) Tabs for other games (open only to invited testers).
       - Steam: you link your account on Steam's own page in your browser. The launcher never
         receives your Steam password; it receives your public Steam ID, has Steam confirm it, and
-        keeps it and your public Steam name on your PC to check whether the copy of the game on
-        this PC is yours. The launcher starts Steam (quietly, in the notification area) only once
-        that is confirmed, namely when the launcher starts and when an update of the game is
-        available; this can be switched off. Patch notes and Workshop pages are read from Steam's
-        public pages; subscribing to Workshop items is carried out by Steam itself.
+        keeps it and your public Steam name on your PC to check whether the copy of the game on this
+        PC is yours. The launcher starts Steam (quietly, in the notification area) only once that is
+        confirmed, namely when the launcher starts and when an update of the game is available; this
+        can be switched off. Patch notes and Workshop pages are read from Steam's public pages;
+        subscribing to Workshop items is carried out by Steam itself.
       - Nexus Mods: browsing needs no account. Installing needs your own Nexus Mods account: the
         personal API key you paste is stored on your PC, encrypted with Windows for your Windows
         user account, and is sent only to Nexus Mods' own interface. Downloads use only the routes
@@ -126,168 +307,233 @@ them carefully.
         deleting it signs you out). An archive you download there is kept in launcher\downloads,
         installed, and deleted after a day.
    g) Discord Rich Presence (on by default, off under Settings and under Right Shift > Discord
-      Status) shows in your Discord status which game and page you are on. It communicates only
-      with the Discord application running on your PC; nothing is sent while it is off or Discord
-      is closed.
-   h) Telemetry ("Share telemetry data") is on by default and can be switched off at any time
-      under Settings > Launcher > Privacy. While it is on, the launcher sends the FMG Cosmetics
-      server technical data about the installation (versions, Windows, processor, memory, graphics
-      card, screens, free disk space, settings, installed mods, feature counts) and about what
-      happened (starts and ends, crashes and errors, downloads, clip uploads and saved clips as
-      figures - never the clip, and the notes the mod writes in the game: servers joined, frame
-      rates, its own errors). Names of your Windows user and PC, profile folders and anything
-      resembling a token are removed first. Chats, keystrokes, file contents, passwords, tokens,
-      account details and browsing are never collected. The complete and binding description,
-      including retention, legal basis and your rights, is section 21 of the Terms.
-   i) Streamer Mode (Settings > Launcher) hides the town for the weather, account details and IDs
-      in the launcher while you share your screen. It does not change what is transmitted.
-   j) Clips. While "Record games" is on and the launcher is running (also in the notification
-      area), Clips records the game that is in front of you: its picture, through Windows' own
-      screen capture, and sound, through Windows' own sound capture. Nothing is read from or
-      inserted into the game, and recording stops shortly after the game leaves the foreground. By
-      default all sound your PC plays is recorded (this can include voice chat and music); you can
-      limit it to the game's own sound, and you can add your microphone, which is off by default
-      (Windows shows when the microphone is in use). Only the last seconds, the clip length you
-      chose, are kept in a buffer on your PC that is overwritten continuously and deleted when
-      recording stops; the save key (F7 unless you change it) saves them as an MP4 in your clips
-      folder. Clips stay on your PC unless you share one by link; nothing is uploaded
-      automatically. Games can be excluded one by one under Clips > Settings. The "Allow it"
-      button there, only when you press it, sets Windows' microphone permission for desktop
-      programs to "allowed" for your own Windows user account and nothing else; Windows' Settings
-      (Privacy > Microphone) can reverse it at any time. Your legal responsibility for what you
-      record and share is set out in section 8 of the Terms.
-   k) Starting with Windows (on by default; Settings > Launcher > Windows). The launcher adds
-      itself to the start-up programs of your own Windows user account (one value under
-      HKEY_CURRENT_USER\...\Run, no administrator rights) and starts hidden in the notification
-      area so that Clips is ready; switching the option off removes that value. "Keep running in
-      the tray" keeps the launcher there when you close its window; its icon's menu ends it.
-   l) Import from other clients, only when you start it, reads - and never changes - the settings,
-      servers and packs of other Minecraft launchers and clients on your PC and copies them into
-      FMG Client. Their account files are never opened.
-   m) Emote sounds. Emotes may play a sound on your PC and on the PCs of FMG Client players near
-      you. A sound file you place in the emote-sounds folder of the game folder replaces an
-      emote's sound on your own PC only; it is never transmitted. You are responsible for having
-      the right to use files you place there.
-   n) Updates. The launcher checks for new versions when it starts and installs them
-      automatically. The Software is never replaced while the game is running.
-   o) Live Ping (in the Ping mod, on by default) measures your ping every few seconds the way
-      Minecraft's own server list does: a short, separate status request to the server you play
-      on. The server can see these requests like a server-list refresh; nothing is sent over the
+      Status) shows in your Discord status which game and page you are on. It communicates only with
+      the Discord application running on your PC; nothing is sent while it is off or Discord is
+      closed.
+   h) Game status for friends. While "Show the game I'm playing" is on (Friends settings, on by
+      default), the launcher checks about every 15 seconds which game is running on your PC - from
+      Steam's own record of the running game, from the names of running programs compared with a
+      list of known games, and from the folder a program was started from - and shows only that
+      game's name to your FMG friends. It does not open other programs, read their memory or record
+      anything else about them. Switching the option off stops the check.
+   i) Telemetry ("Share telemetry data") is on by default and can be switched off at any time under
+      Settings > Launcher > Privacy. While it is on, the launcher sends the FMG Cosmetics server
+      technical data about the installation (versions, Windows, processor, memory, graphics card,
+      screens, free disk space, settings, installed mods, feature counts) and about what happened
+      (starts and ends, crashes and errors, downloads, clip uploads and saved clips as figures -
+      never the clip, and the notes the mod writes in the game: servers joined, frame rates, its own
+      errors). Names of your Windows user and PC, profile folders and anything resembling a token
+      are removed first. Chats, keystrokes, file contents, passwords, tokens, account details and
+      browsing are never collected. The complete and binding description, including retention, legal
+      basis and your rights, is section 21 of the Terms.
+   j) Streamer Mode (Settings > Launcher) hides the town for the weather, account details and IDs in
+      the launcher while you share your screen. It does not change what is transmitted.
+   k) Clips. While "Record games" is on and the launcher is running (also in the notification area),
+      Clips records the game that is in front of you: its picture, through Windows' own screen
+      capture, and sound, through Windows' own sound capture. Nothing is read from or inserted into
+      the game, and recording stops shortly after the game leaves the foreground. By default all
+      sound your PC plays is recorded (this can include voice chat and music); you can limit it to
+      the game's own sound, and you can add your microphone, which is off by default (Windows shows
+      when the microphone is in use). Only the last seconds, the clip length you chose, are kept in
+      a buffer on your PC that is overwritten continuously and deleted when recording stops; the
+      save key (F7 unless you change it) saves them as an MP4 in your clips folder. Clips stay on
+      your PC unless you share one by link; nothing is uploaded automatically. Games can be excluded
+      one by one under Clips > Settings. The "Allow it" button there, only when you press it, sets
+      Windows' microphone permission for desktop programs to "allowed" for your own Windows user
+      account and nothing else; Windows' Settings (Privacy > Microphone) can reverse it at any time.
+      Your legal responsibility for what you record and share is set out in section 8 of the Terms.
+   l) Starting with Windows (on by default; Settings > Launcher > Windows). The launcher adds itself
+      to the start-up programs of your own Windows user account (one value under
+      HKEY_CURRENT_USER\...\Run, no administrator rights) and starts hidden in the notification area
+      so that Clips is ready; switching the option off removes that value. "Keep running in the
+      tray" keeps the launcher there when you close its window; its icon's menu ends it.
+   m) Import from other clients, only when you start it, reads - and never changes - the settings,
+      servers and packs of other Minecraft launchers and clients on your PC and copies them into FMG
+      Client. Their account files are never opened.
+   n) Emote sounds. Emotes may play a sound on your PC and on the PCs of FMG Client players near
+      you. A sound file you place in the emote-sounds folder of the game folder replaces an emote's
+      sound on your own PC only; it is never transmitted. You are responsible for having the right
+      to use files you place there.
+   o) Updates. The launcher checks for new versions when it starts and while it runs, and installs
+      them automatically. The Software is never replaced while the game is running.
+   p) Live Ping (in the Ping mod, on by default) measures your ping every few seconds the way
+      Minecraft's own server list does: a short, separate status request to the server you play on.
+      The server can see these requests like a server-list refresh; nothing is sent over the
       connection you play on. It can be switched off in the Ping mod's settings.
+   q) Language. The launcher and the installer show their texts in English, German, Spanish, French,
+      Polish or Turkish. The language is chosen at the first installation (suggested from your
+      Windows language) and can be changed under Settings > Launcher; it is stored in the launcher's
+      settings file on your PC. Legal texts are provided in English only (section 18 d).
 
 
-6. THIRD-PARTY COMPONENTS
+9. UPDATES AND CHANGES
+
+   a) The Software updates itself through the Official Channels. Updates may add, change or remove
+      features, Assets and Minecraft versions, and may be required for the Online Service to keep
+      working. This License, in the version delivered with an update, applies to that update
+      (section 18 a).
+   b) We may make the Online Service require a minimum version of the Software, and an administrator
+      may roll launchers back to an earlier version where a release causes problems.
+   c) Nothing in this section obliges us to provide updates (section 13 b).
+
+
+10. THIRD-PARTY COMPONENTS
 
    a) The installer and the launcher contain or download works of other people, for example other
-      Fabric mods, Fabric API, FFmpeg, Fabric Loader's version file, the LZMA SDK and Microsoft's
-      WebView2 loader. They are listed, with their authors, licences and sources, in
-      THIRD-PARTY-NOTICES.md.
+      Fabric mods, Fabric API, Fabric Loader's version files, FFmpeg, the LZMA SDK, Microsoft's
+      WebView2 loader and the Twemoji emoji graphics. They are listed, with their authors, licences
+      and sources, in THIRD-PARTY-NOTICES.md.
    b) Third-party components are not licensed to you by FMG-PLUGINS and are not covered by this
       License. Each remains the property of its authors and is subject exclusively to its own
-      licence, which you must observe. Nothing in this License restricts rights that those
-      licences give you, and nothing in this License claims rights in them for FMG-PLUGINS.
+      licence, which you must observe. Nothing in this License restricts rights that those licences
+      give you, and nothing in this License claims rights in them for FMG-PLUGINS. Where a
+      third-party licence requires that you be offered its source code (for example the GNU General
+      Public License for FFmpeg), that offer is made as described in THIRD-PARTY-NOTICES.md.
    c) Rights holders who believe that FMG Client contains or distributes their work without
-      permission are asked to write to mgn.frd.nw@gmail.com. Justified requests are acted on
-      without undue delay (THIRD-PARTY-NOTICES.md, "For rights holders").
+      permission are asked to write to mgn.frd.nw@gmail.com. Justified requests are acted on without
+      undue delay (THIRD-PARTY-NOTICES.md, "For rights holders").
 
 
-7. MINECRAFT AND OTHER GAMES; TRADEMARKS
+11. MINECRAFT AND OTHER GAMES; TRADEMARKS
 
    NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
-   "Minecraft" is a trademark of Mojang Synergies AB / Microsoft. You need your own legitimate copy
-   of Minecraft: Java Edition to use FMG Client. The Software does not contain or distribute any
-   part of Minecraft itself; the game's files are downloaded from Mojang's servers to your PC with
-   your own account.
+   a) "Minecraft" is a trademark of Mojang Synergies AB / Microsoft. You need your own legitimate
+      copy of Minecraft: Java Edition to use FMG Client. The Software does not contain or distribute
+      any part of Minecraft itself; the game's files are downloaded from Mojang's servers to your PC
+      with your own account. Your use of Minecraft remains subject to Mojang's and Microsoft's own
+      terms, in particular the Minecraft End User License Agreement and the Minecraft Usage
+      Guidelines.
+   b) A tab for another game is not an official product of that game and is not approved by or
+      associated with its maker, Valve (Steam), Nexus Mods or Discord. You need your own copy of the
+      game; the Software does not contain or distribute any part of it. Patch notes, mod names,
+      descriptions and pictures displayed on such a tab belong to their owners.
+   c) GeoSpotter is not associated with GeoGuessr. Its street photos come from Mapillary and belong
+      to the people who took them; its map comes from OpenStreetMap and OpenFreeMap. Weather data
+      and warnings belong to Open-Meteo, the Deutscher Wetterdienst and the US National Weather
+      Service respectively.
+   d) All other product names, game names and names of emotes that refer to games, works or people
+      are used only to describe what they refer to; they belong to their respective owners, and no
+      association with or endorsement by them is claimed.
 
-   A tab for another game is not an official product of that game and is not approved by or
-   associated with its maker, Valve (Steam), Nexus Mods or Discord. You need your own copy of the
-   game; the Software does not contain or distribute any part of it. Patch notes, mod names,
-   descriptions and pictures displayed on such a tab belong to their owners. GeoSpotter is not
-   associated with GeoGuessr; its map and Street View pictures are Google's.
 
-   All other product names, game names and names of emotes that refer to games, works or people
-   are used only to describe what they refer to; they belong to their respective owners, and no
-   association with or endorsement by them is claimed.
-
-
-8. PLAYING ON SERVERS, AND MODS
+12. PLAYING ON SERVERS, AND MODS
 
    Many servers have rules about which mods and clients are permitted, and some use anticheat
    systems. Complying with the rules of the servers you play on is your responsibility. We are not
-   responsible if a server or an anticheat system restricts, kicks or bans you; section 10 remains
+   responsible if a server or an anticheat system restricts, kicks or bans you; section 15 remains
    unaffected. The same applies to mods you install for any game: which mods you use is your
    decision.
 
 
-9. NO WARRANTY, AND SECURITY
+13. NO WARRANTY, AND SECURITY
 
-   a) The Software is provided free of charge, "as is" and "as available". We do not promise that
-      it has particular properties, is suitable for a particular purpose, works without errors or
-      interruptions, is secure or free of harmful components, remains available, or does not
-      infringe rights of others. No statement in the Software, in patch notes or elsewhere is a
-      guarantee.
+   a) The Software is provided free of charge, "as is" and "as available". We do not promise that it
+      has particular properties, is suitable for a particular purpose, works without errors or
+      interruptions, is compatible with your PC, your other software or a particular Minecraft
+      version, is secure or free of harmful components, remains available, or does not infringe
+      rights of others. No statement in the Software, in patch notes or elsewhere is a guarantee or
+      an assurance of a quality.
    b) Because the Software is given free of charge, our responsibility for defects of quality and
-      defects of title follows the statutory rules for gratuitous contracts: we are responsible
-      for a defect only if we fraudulently concealed it (Sections 523, 524 and 600 of the German
-      Civil Code, applied accordingly). We are not obliged to provide maintenance, support or
-      updates.
+      defects of title follows the statutory rules for gratuitous contracts: we are responsible for
+      a defect only if we fraudulently concealed it (Sections 523, 524 and 600 of the German Civil
+      Code, applied accordingly). We are not obliged to provide maintenance, support or updates.
    c) The Software is a free hobby project of a private developer. It is not developed, tested or
       operated to the standards of commercial or security software, and no security audit or
-      certification has been carried out. Using it - downloading, installing, updating, signing
-      in, installing mods and other content, joining servers - can expose your PC, your data and
-      your accounts to the risks described in section 10 of the Terms. You are responsible for
-      securing your PC, keeping backups and protecting your accounts.
-   d) Beta versions of the Software are for testing, may not work and may damage or lose data.
-      Older Minecraft versions the Software offers (for example 1.12.2) no longer receive updates
-      from Mojang.
-   e) Rights you have under mandatory law remain unaffected.
+      certification has been carried out. Using it - downloading, installing, updating, signing in,
+      installing mods and other content, joining servers, opening links - can expose your PC, your
+      data and your accounts to the risks described in section 10 of the Terms. You are responsible
+      for securing your PC, keeping backups and protecting your accounts.
+   d) Beta versions of the Software and beta Minecraft versions it offers (currently Minecraft 26.4)
+      are for testing, may not work and may damage or lose data. Older Minecraft versions the
+      Software offers (for example 1.12.2) no longer receive updates from Mojang.
+   e) Weather, weather warnings and the advice shown with them are not an official warning service,
+      may be late, incomplete, wrong or missing, and must never be relied on for your safety or the
+      safety of others. Always follow the official warnings and instructions of the authorities
+      where you are.
+   f) Translations of the Software's texts may contain errors. Rights you have under mandatory law
+      remain unaffected.
 
 
-10. LIABILITY
+14. LIABILITY
 
    a) We are liable without limitation for damage caused intentionally or by gross negligence; for
       injury to life, body or health for which we are at fault; under the German Product Liability
       Act (Produkthaftungsgesetz) where it applies; for defects we fraudulently concealed; and
       within the scope of a guarantee, if we expressly gave one.
-   b) The Software is provided free of charge. In all cases not covered by a), our liability
-      follows the statutory standard for gratuitous contracts: we are liable only for intent and
-      gross negligence (Sections 521 and 599 of the German Civil Code, applied accordingly).
+   b) The Software is provided free of charge. In all cases not covered by a), our liability follows
+      the statutory standard for gratuitous contracts: we are liable only for intent and gross
+      negligence (Sections 521 and 599 of the German Civil Code, applied accordingly).
    c) If, in an individual case, the standard in b) does not apply, we are liable for slight
-      negligence only where we breach an essential obligation of the Agreement - an obligation
-      whose fulfilment makes the proper performance of the Agreement possible in the first place
-      and on whose observance you may regularly rely - and then only up to the damage that was
-      foreseeable and typical for an agreement of this kind when it was concluded.
+      negligence only where we breach an essential obligation of the Agreement - an obligation whose
+      fulfilment makes the proper performance of the Agreement possible in the first place and on
+      whose observance you may regularly rely - and then only up to the damage that was foreseeable
+      and typical for an agreement of this kind when it was concluded.
    d) Section 12 d) to f) of the Terms (examples of excluded damage, loss of data, scope of the
       limitations) applies to this License as well.
-   e) If a third party brings a claim against us because you culpably breached this License, you
+   e) The limitations in this section also apply to the personal liability of our administrators,
+      helpers and agents.
+
+
+15. ENFORCEMENT AND CONSEQUENCES OF A BREACH
+
+   a) Any use of the Software, the Assets or the Brand Features that this License does not permit
+      infringes our rights and is not covered by the licence in section 3.
+   b) If you breach this License, we may, in addition to ending the licence (section 16 c), restrict
+      or end your access to the Online Service, remove or block your account, coins, items and
+      content, and refuse new accounts (section 14 c of the Terms). Measures are proportionate to
+      the breach; you will be told why where the law requires it.
+   c) We reserve all statutory claims, in particular for removal, injunctive relief, information,
+      damages, and the destruction or surrender of unlawful copies (for example under Sections 97 to
+      101 of the German Copyright Act), and the right to have unlawful copies, Derivative Works and
+      uses of the Brand Features removed by the platforms and hosts on which they appear.
+   d) If a third party brings a claim against us because you culpably breached this License, you
       will indemnify us as described in section 13 of the Terms.
+   e) If you become aware of a copy, a Derivative Work or a use of the Brand Features that breaches
+      this License, we would be grateful if you told us (mgn.frd.nw@gmail.com).
 
 
-11. TERM AND TERMINATION
+16. TERM AND TERMINATION
 
    a) This License applies from the moment you accept it and for as long as you use the Software.
    b) You may end it at any time by ceasing to use the Software and deleting all copies.
-   c) The licence in section 2 ends automatically, without notice, if you breach section 3. We may
-      also end it by notice if you otherwise breach the Agreement more than insignificantly. When
-      it ends you must stop using the Software and delete all copies.
-   d) Sections 1, 3, 6, 7 and 9 to 12 continue to apply after the License has ended.
+   c) The licence in section 3 ends automatically, without notice, if you breach section 4. We may
+      also end it by notice if you otherwise breach the Agreement more than insignificantly, and for
+      good cause. When it ends you must stop using the Software and delete all copies, including
+      backup copies.
+   d) Sections 1, 2, 4, 6, 7, 10, 11 and 13 to 18 continue to apply after the License has ended.
 
 
-12. FINAL PROVISIONS
+17. COMPLIANCE AND INDEPENDENT ADVICE
+
+   a) You are responsible for using the Software in compliance with the law that applies to you,
+      including the law on copyright, data protection and the recording of other people.
+   b) Nothing in this License is legal advice. If you are unsure whether a particular use is
+      permitted, ask us before you start (section 4).
+
+
+18. FINAL PROVISIONS
 
    a) New versions of the Software may come with a new version of this License. The License
-      delivered with a release applies to that release and becomes binding when you accept it on
-      the launcher's agreement screen.
+      delivered with a release applies to that release and becomes binding when you accept it on the
+      launcher's agreement screen.
    b) This License is governed by the laws of the Federal Republic of Germany, excluding the UN
-      Convention on Contracts for the International Sale of Goods. If you are a consumer with your
-      habitual residence in another country, you additionally keep the protection of those
-      provisions of your country's law that cannot be derogated from by agreement.
-   c) If a provision of this License is or becomes invalid or unenforceable in whole or in part,
-      the remaining provisions stay in force. The invalid provision is replaced by the applicable
-      statutory rule.
-   d) This License is written in English. A translation, if one is provided, is for convenience
-      only; the English version prevails.
+      Convention on Contracts for the International Sale of Goods and the conflict-of-law rules. If
+      you are a consumer with your habitual residence in another country, you additionally keep the
+      protection of those provisions of your country's law that cannot be derogated from by
+      agreement.
+   c) If a provision of this License is or becomes invalid or unenforceable in whole or in part, the
+      remaining provisions stay in force. The invalid provision is replaced by the applicable
+      statutory rule. A limitation that is too broad is to be read as the broadest limitation that
+      is still permitted.
+   d) This License is written in English and is provided in English only, also when the Software's
+      user interface is shown in another language. A translation, if one is ever provided, is for
+      convenience only; the English version prevails.
+   e) You may not transfer the Agreement or your rights under it to anyone else. We may transfer the
+      Agreement to a successor who continues the Software; you will be informed, and you may end the
+      Agreement at any time (section 16 b).
+   f) If we do not enforce a provision of this License, or do so late, this is not a waiver of it or
+      of any other provision.
+   g) Headings are for convenience only and do not affect the interpretation of this License.
 
-
-Questions and permission requests: mgn.frd.nw@gmail.com
+ Questions and permission requests: mgn.frd.nw@gmail.com

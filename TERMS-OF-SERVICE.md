@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Version 1.10, 11 December 2026
+Version 1.11, 18 December 2026
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -88,7 +88,7 @@ PART A - TERMS OF SERVICE
 5. ACCEPTABLE USE AND FAIR PLAY
 
    a) Observe the rules of every server you join. Many servers decide which clients and mods they
-      permit; complying with those rules is your responsibility (License, section 8).
+      permit; complying with those rules is your responsibility (License, section 12).
    b) You must not interfere with the FMG Cosmetics server or other players' use of it. In
       particular you must not automate, overload, scan, probe or deceive it, circumvent its limits
       or protections, exploit errors to obtain coins or items, or pass on methods for doing so.
@@ -96,9 +96,38 @@ PART A - TERMS OF SERVICE
    c) You must not use anything FMG Client displays to other players - names of designs, pictures,
       badges, emotes, pets, clips - to harass, threaten, insult, impersonate or deceive anyone.
    d) You must not use FMG Client for any unlawful purpose or in breach of the rights of others.
+   e) Accounts. You must not create, use or control several FMG Cosmetics accounts in order to
+      obtain more coins, items, rewards or achievements than one player could, to avoid limits, bans
+      or other measures, or to manipulate votes, reports or other players. You must not share, sell,
+      rent, lend or give away your account or let someone else play with it, and you must not use
+      another person's account.
+   f) Real-money trading. You must not buy, sell, trade or offer coins, items, accounts,
+      achievements or FMG+ benefits for real money or anything else of real-world value, or arrange
+      or advertise such deals, inside or outside FMG Client.
+   g) Messages, names and links. In messages, notes, names, designs and anything else other players
+      can see, you must not harass, bully, threaten, insult, stalk or discriminate against anyone;
+      publish other people's personal data (for example addresses, phone numbers or pictures)
+      without their consent; send spam, chain messages or advertising; send links to malware,
+      phishing pages, scams, sexual content, extremist content or other unlawful content; pretend to
+      be an administrator of FMG Client or another person; or ask other players for passwords,
+      sign-in codes or account details. Administrators of FMG Client will never ask you for a
+      password or a sign-in code.
+   h) Joining worlds. A Join World address is shared with your friends so that they can join your
+      world. Friends who receive it must not pass it on to anyone else without the host's consent.
+      As a host, you are responsible for what happens in your world and for whom you let in.
+   i) Fair data. You must not send false or manipulated data to the FMG Cosmetics server, including
+      in telemetry, in game results, in achievement progress, in reports or in votes, and you must
+      not use automated tools, macros or bots to play the launcher's games, to collect coins or to
+      obtain achievements.
+   j) Protection of minors. You must not contact, message or befriend minors for any sexual or
+      otherwise harmful purpose, and you must not send minors content that is unsuitable for them.
+      We cooperate with the competent authorities where the law requires it.
+   k) Measures. A breach of this section may lead to the measures in section 7 d), section 6 e) and
+      section 14 c), and to the removal of coins, items or achievements obtained through the breach.
+      Section 7 e) (objections) applies.
 
 
-6. COINS, GAMES, PERKS, COSMETICS, EMOTES, PETS, BADGES AND GIFTS
+6. COINS, GAMES, ACHIEVEMENTS, PERKS, COSMETICS, EMOTES, PETS, BADGES AND GIFTS
 
    a) No monetary value. Coins are free points that exist only inside FMG Client. They are never
       sold, cannot be bought, and cannot be cashed out, traded, transferred, sold or exchanged for
@@ -135,6 +164,19 @@ PART A - TERMS OF SERVICE
       until the end of the period already running. Items only members can use can be used while the
       membership is active and are hidden when it ends; the lower price applies to coin prices only.
       The benefits may change; section 14 applies.
+   h) Achievements. FMG Client shows achievements that are unlocked by using FMG Client (for example
+      by playing, by being part of FMG for a time, by owning items or by taking part in a seasonal
+      event). Some achievements are hidden until they are unlocked, some can only be unlocked during
+      their season, and some are counted only while telemetry is on (section 21). An achievement can
+      bring a one-time reward in coins, shown next to it. Achievements, their conditions and their
+      rewards may be added, changed or removed at any time; progress is counted by the FMG Cosmetics
+      server from the data it already has, may be incomplete or delayed, and is not a promise. There
+      is no claim to an achievement or to its reward. Achievements and rewards obtained through an
+      error or a breach of this Agreement may be removed (section 6 e).
+   i) Seasons and announced items. Seasonal items, emotes, games and achievements are offered only
+      during the periods shown in the launcher. Items, features or seasons that are announced as
+      coming in future (for example "from Christmas 2027") are plans, not promises, and may change
+      or not appear.
 
 
 7. CONTENT YOU SHOW TO OTHERS, AND MODERATION
@@ -167,7 +209,8 @@ PART A - TERMS OF SERVICE
       whether they are online. Messages can only be sent between friends, are limited in length and
       number, and are deleted after 30 days. Your status (online, away, do not disturb, invisible)
       and what you are doing (in the launcher; playing FMG Client, with its version and - for public
-      servers only - the server's name; playing a game from another tab) are shown to the people you choose
+      servers only - the server's name; playing a game from another tab; and, while "Show the game I'm
+playing" is on, the name of another game running on your PC) are shown to the people you choose
       in the settings: everyone who can see you, only your friends, or nobody. "Invisible" shows you
       as offline. You can block a player: they are removed from your friends and can no longer send
       you requests or messages. You can report a message or a player's name to the administrators;
@@ -183,6 +226,15 @@ PART A - TERMS OF SERVICE
    k) Warnings. Where a reported message or name breaches b), an administrator may send you a
       written warning instead of or before another measure. It is shown to you in the launcher and
       in the game until you confirm that you have read it.
+   l) Join World. While you host a world with hosting on and "Friends can join my worlds" is on,
+      your friends who play the same Minecraft version see a Join World button next to your name. It
+      passes the address of your hosted world to their game. You can switch this off at any time
+      under Friends settings or in FMG Client's settings; the address is then no longer passed on.
+      Section 5 h) applies.
+   m) Emoji and links. Messages can contain emoji (shown with the Twemoji graphics,
+      THIRD-PARTY-NOTICES.md) and links. Before a link opens in your browser, the launcher asks you
+      to confirm it and shows the address. Links lead to pages of third parties; opening them is at
+      your own risk, and we are not responsible for their content (section 9).
 
 
 8. CLIPS: RECORDING AND SHARING
@@ -230,6 +282,23 @@ PART A - TERMS OF SERVICE
       your own risk.
    c) Third-party services may change, be interrupted or end at any time. Features of FMG Client
       that depend on them may then stop working.
+   d) Weather and weather warnings - important. The weather on the launcher's background and the
+      warnings for dangerous weather (for towns in Germany from the Deutscher Wetterdienst, for
+      towns in the United States from the US National Weather Service) are shown for information and
+      convenience only. FMG Client is not a warning service and is not connected to any official
+      warning system. Warnings are fetched only every few minutes and only while the launcher is
+      running and connected to the internet; they may be late, incomplete, shortened, wrongly
+      translated, shown for a slightly different area, or missing altogether, and the advice shown
+      with them is general and cannot take your situation into account. Never rely on FMG Client for
+      your safety or the safety of others, and never delay protective action because FMG Client
+      shows no warning. Always follow the official warnings, warning apps, radio and television
+      broadcasts and the instructions of the authorities and emergency services where you are. In an
+      emergency, call the local emergency number (112 in Europe, 911 in the USA). Section 12 a)
+      remains unaffected.
+   e) Translations. The launcher and the installer can show their texts in several languages.
+      Translations are provided for convenience and may be inaccurate. Where a translated text
+      differs from the English text, the English text applies. Legal texts are provided in English
+      only (section 17 c).
 
 
 10. SECURITY - PLEASE READ
@@ -249,13 +318,15 @@ PART A - TERMS OF SERVICE
       clips, coins or items are lost, altered or disclosed; and that online services are
       interrupted, attacked or discontinued.
    c) Beta versions are early versions for testing; they may not work, may damage or lose data and
-      may change or be withdrawn at any time. The older Minecraft versions FMG Client offers (for
+      may change or be withdrawn at any time. This includes support for Minecraft versions that the
+      launcher marks as "Beta" (currently Minecraft 26.4), which keep their own folder inside the
+      FMGClient folder. The older Minecraft versions FMG Client offers (for
       example 1.12.2) no longer receive updates from Mojang and may have weaknesses of their own;
       play them only on servers you trust.
    d) Your part. You are responsible for protecting your PC and your data: keep Windows and your
       security software up to date, keep backups of everything that matters to you (worlds, saves,
       mods, screenshots, clips), use strong passwords and two-step sign-in, and obtain FMG Client
-      only from its official sources (License, section 2).
+      only from its official sources (License, section 3).
    e) If you are not willing to accept the risks described in this section, do not install or use
       FMG Client.
    f) If you discover a security problem, please report it privately to the contact in section
@@ -365,8 +436,20 @@ PART A - TERMS OF SERVICE
       statutory rule.
    b) No oral side agreements exist. Changes to this Agreement are made only as described in
       section 15.
-   c) This document is written in English. A translation, if one is provided, is for convenience
-      only; the English version prevails.
+   c) This document is written in English and is provided in English only, also when the launcher's
+      user interface is shown in another language. A translation, if one is ever provided, is for
+      convenience only; the English version prevails.
+   d) We may transfer this Agreement, with all rights and obligations, to a successor who continues
+      FMG Client. You will be informed in the launcher; you may end the Agreement at any time
+      (section 14 b). You may not transfer the Agreement or your account to anyone else.
+   e) If we do not enforce a provision of this Agreement, or do so late, this is not a waiver of it.
+   f) We are not responsible for delays or failures caused by events beyond our reasonable control,
+      for example failures of hosting providers, networks or third-party services, attacks, power
+      failures, natural events or official measures; section 12 a) remains unaffected.
+   g) Notices to you are given in the launcher, in the game or, where you have written to us, by
+      e-mail. Notices to us are sent to the contact in section 1 c).
+   h) Headings are for convenience only and do not affect the interpretation of this Agreement.
+      Sections 5, 6 f), 7 c), 11 to 13, 16 and 17 continue to apply after the Agreement has ended.
 
 
 PART B - PRIVACY NOTICE
@@ -467,6 +550,12 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       Purpose: the friends, messages and Discover functions you use, and moderation. Legal basis:
       Art. 6 (1) (b) GDPR; for reports and moderation Art. 6 (1) (f) GDPR (protecting players, in
       particular minors).
+      Your activity can include the name of another game running on your PC, while "Show the game
+      I'm playing" is on (section 7 h), and, while you host a world and "Friends can join my worlds"
+      is on, the address of your hosted world (section 7 l), which is passed only to friends who
+      press Join World and who are online at that moment. Both are held only in the server's memory
+      while you are connected and are not stored. The check for a running game happens on your PC;
+      only the game's name is transmitted.
    m) FMG+, the Feedback Portal and Dev Insights (sections 6 g, 7 j). Data: your membership (plan,
       start, end, renewal, who gave it) and its history (started, renewed, cancelled, ended, plan
       changed, Discover priority switched, Dev Insights read, votes), and your votes and notes in the
@@ -486,6 +575,14 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       street photos; no data about you is sent to Mapillary for this. Legal basis: Art. 6 (1) (b) GDPR.
    q) Warnings (section 7 k). Data: the warning's text, who sent it, when, and whether you have
       confirmed it. Legal basis: Art. 6 (1) (f) GDPR (protecting players, in particular minors).
+   r) Achievements (section 6 h). Data: which achievements you have unlocked and when, and lifetime
+      counters derived from data the FMG Cosmetics server already holds about your use of FMG Client
+      (for example days since you joined, hours played, coins won, hands won, rounds played,
+      messages sent, emotes played, clips shared, friends and items owned, and - from telemetry,
+      only while it is on - the addresses of servers you joined and the times FMG Client was
+      started). Purpose: showing your achievements and their progress and granting their rewards.
+      Legal basis: Art. 6 (1) (b) GDPR; where telemetry data is used, Art. 6 (1) (f) GDPR as
+      described in section 21 h).
 
 
 21. TELEMETRY ("SHARE TELEMETRY DATA")
@@ -617,6 +714,11 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
      minutes while the launcher is open. No location is ever determined automatically.
    - e4mc: only while you host a world for friends. Your world's connection then runs through
      e4mc's relay (e4mc.link).
+   - Deutscher Wetterdienst (Germany, maps.dwd.de) and US National Weather Service
+     (api.weather.gov): only if your town for the weather is in Germany or the United States and
+     "Warn me about dangerous weather" is on. The launcher sends the coordinates of that town, about
+     every 5 minutes while it is open (more often while a severe warning is active), to receive the
+     official warnings for that place.
    - Steam (Valve Corporation): on a tab for another game (invited testers only) - linking your Steam account on
      Steam's own page (the launcher receives only your public Steam ID and name), the game's
      public news, the Steam Workshop and the store page.
@@ -652,6 +754,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    - Clips shared by link: 72 hours.
    - Live room: not stored.
    - Friend list, blocked players and FMG Friends settings: for as long as you use FMG Cosmetics.
+   - Achievements and their lifetime counters, including the addresses of servers you joined: for as
+     long as you use FMG Cosmetics.
+   - The game you are playing and the address of a hosted world (Join World): not stored.
    - Messages between friends, and GIFs you uploaded for them: 30 days. Status and activity: not
      stored.
    - Reports: 15 days.
@@ -664,7 +769,7 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    - Telemetry: events (sessions, crashes, servers, frame rates, errors) 90 days; the details of
      an installation until 120 days after its last report; daily totals for all installations
      together (how many were active, sessions, hours played and crashes on each day - nothing
-     about a single installation or player) 400 days; after switching telemetry off, 14 days.
+     about a single installation or player) 5 years; after switching telemetry off, 14 days.
    - Connection data at the hosting provider: according to the provider's own short retention
      periods.
    - Messages you send us: until your request has been dealt with, and afterwards for as long as
@@ -738,7 +843,9 @@ rights and freedoms, or the processing serves to establish, exercise or defend l
    a) FMG Client stores on your PC what it needs to do what you ask of it: your settings, the
       sign-in data described above (encrypted), your linked Steam ID and name, your skins, your
       clips and the temporary recording buffer, downloaded game files, mods and caches, the
-      profile of the pages displayed inside the launcher (launcher\webview) and, while telemetry
+      profile of the pages displayed inside the launcher (launcher\webview), the language you chose
+      (written once by the installer at the first installation, then by the launcher) and, while
+      telemetry
       is on, the telemetry waiting to be sent. Storing and reading this information is strictly
       necessary to provide the functions you expressly request (Section 25 (2) no. 2 TDDDG). For
       telemetry, see section 21 h).

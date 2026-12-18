@@ -1,6 +1,6 @@
 # Third-party notices
 
-For FMG Launcher 1.8.4 / FMG Client 1.8.4.
+For FMG Launcher 1.9.0 / FMG Client 1.9.0.
 
 FMG Client works together with software and content made by other people. This file lists it, with
 its authors, licences and sources. None of it is made by FMG-PLUGINS and none of it is covered by the
@@ -10,7 +10,8 @@ nothing in it claims rights in these components for FMG-PLUGINS.
 
 This file distinguishes three things, because they are legally different:
 
-1. **Carried:** files that are inside the FMG Client installer or the FMG Launcher (sections 1 to 5).
+1. **Carried:** files that are inside the FMG Client installer, the FMG Launcher or the FMG Client mod
+   (sections 1 to 5 and 5b).
 2. **Downloaded for you:** files the launcher fetches from their author's own distribution channel
    (Modrinth) onto your PC. FMG Client does not hand out copies of them (section 6).
 3. **Offered:** mods the launcher only suggests; nothing is downloaded unless you click (section 7).
@@ -21,6 +22,21 @@ If you hold rights in something listed here, or believe FMG Client contains, dow
 your work in a way your licence does not allow, write to **mgn.frd.nw@gmail.com** with the work
 concerned. Justified requests are acted on without undue delay: the component is removed from the
 next release, and earlier releases that carry it are withdrawn from the releases page.
+
+So that a request can be handled quickly, it should contain: your name and how to reach you; the
+work concerned and the rights you hold in it (or the rights holder you act for); where in FMG Client
+the work appears (component, file, screen or item); why the use is not permitted, for example which
+licence condition is not met; and what you ask us to do. You will receive a confirmation of receipt
+and, after the request has been examined, a reply that explains what was done. Where a request
+concerns content that players uploaded (for example a cape picture), the procedure for reporting
+content in section 7 f) of the Terms of Service applies as well. If a use turns out to be permitted
+after all, you will be told why. We will not use the information in a request for any other purpose.
+
+This file is provided for information and to comply with the licences listed in it. It is not part
+of the FMG Client License and does not grant or limit any rights in the components it lists; their
+own licences apply. Where this file and a component's licence differ, the licence prevails. Errors
+or omissions in this file are corrected as soon as they become known and do not affect the rights
+of the rights holders.
 
 Up to FMG Launcher 1.5.1 the installer carried the files of the mods in sections 6 and 7 itself.
 Since FMG Launcher 1.6.0 it no longer does: none of those mods is inside the installer, the
@@ -119,6 +135,16 @@ THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   typed into them. Their sign-ins are kept in `<game folder>\launcher\webview`, the launcher's own
   browser profile - delete that folder to sign out everywhere at once.
 
+## 5b. Twemoji emoji graphics (carried in the launcher and the mod)
+
+The emoji in FMG Friends messages, in the launcher and in the game, are **Twemoji** graphics:
+Copyright 2019 Twitter, Inc. and other contributors, and the contributors of the maintained Twemoji
+project (https://github.com/jdecked/twemoji), licensed under **CC BY 4.0**
+(https://creativecommons.org/licenses/by/4.0/). FMG Client uses 359 of them from Twemoji 15. They
+were changed only in form: drawn at small sizes and combined into one picture (the launcher) and into
+a font (the game). The emoji picker shows "Emoji by Twemoji". No endorsement by Twitter, X Corp. or
+the Twemoji contributors is implied.
+
 ## 6. Mods the launcher downloads for you (not carried)
 
 So that the game runs well out of the box, the launcher downloads the mods below from **Modrinth's
@@ -128,15 +154,15 @@ files, published there by their authors, and they are used under their authors' 
 does not modify them and does not hand out copies of them. Each is a separate .jar in your `mods`
 folder that you can remove, switch off or replace in the launcher's Add-Ons tab.
 
-| Mod | Version (26.2 / 26.3) | Made by | Licence | Source | When |
+| Mod | Version (26.2 / 26.3 / 26.4 beta) | Made by | Licence | Source | When |
 | --- | --- | --- | --- | --- | --- |
-| Sodium | 0.9.2+mc26.2 / 0.9.3-alpha.1+mc26.3 | JellySquid (CaffeineMC) | PolyForm Shield 1.0.0 | https://github.com/CaffeineMC/sodium | first start |
-| Lithium | 0.25.3+mc26.2 / 0.26.2+mc26.3 | JellySquid, 2No2Name | LGPL-3.0-only | https://github.com/CaffeineMC/lithium-fabric | first start |
+| Sodium | 0.9.2+mc26.2 / 0.9.3-alpha.1+mc26.3 / 0.9.4+mc26.4 | JellySquid (CaffeineMC) | PolyForm Shield 1.0.0 | https://github.com/CaffeineMC/sodium | first start |
+| Lithium | 0.25.3+mc26.2 / 0.26.2+mc26.3 / 0.27.1+mc26.4 | JellySquid, 2No2Name | LGPL-3.0-only | https://github.com/CaffeineMC/lithium-fabric | first start |
 | FerriteCore | 9.0.0 | malte0811 | MIT | https://github.com/malte0811/FerriteCore | first start |
-| EntityCulling | 1.11.2 / 1.11.3 | tr7zw | tr7zw Protective License (below) | https://github.com/tr7zw/EntityCulling | first start |
-| Iris | 1.11.4+mc26.2 / 1.11.7+mc26.3 | coderbot, IMS212, Justsnoopy30, FoundationGames | LGPL-3.0-only | https://github.com/IrisShaders/Iris | when you first switch a shader on |
+| EntityCulling | 1.11.2 / 1.11.3 / 1.12.3 | tr7zw | tr7zw Protective License (below) | https://github.com/tr7zw/EntityCulling | first start |
+| Iris | 1.11.4+mc26.2 / 1.11.7+mc26.3 / 1.12.4+mc26.4 | coderbot, IMS212, Justsnoopy30, FoundationGames | LGPL-3.0-only | https://github.com/IrisShaders/Iris | when you first switch a shader on |
 | e4mc | newest for your version | Skye | MIT | https://modrinth.com/mod/e4mc | when you first host a world |
-| Fabric API (26.3 only) | 0.163.0+26.3 | FabricMC | Apache-2.0 | https://github.com/FabricMC/fabric | first start of 26.3 |
+| Fabric API (26.3 and 26.4) | 0.163.0+26.3 / 0.169.4+26.4 | FabricMC | Apache-2.0 | https://github.com/FabricMC/fabric | first start of 26.3 or 26.4 |
 
 FMG Client is free and non-commercial: it is not sold, carries no advertising and earns nothing.
 e4mc's relay (e4mc.link) carries the connection while you host a world.
@@ -202,6 +228,13 @@ settings file comes from FMG Client; the mod does not.
   MapillaryJS (MIT), loaded from unpkg.com.
 - **Server lists (Discover):** server names and addresses are listed as their operators publish
   them; the servers are not operated by or associated with FMG-PLUGINS.
+- **Weather warnings:** for towns in Germany, official warnings of the **Deutscher Wetterdienst**
+  (source: Deutscher Wetterdienst, https://www.dwd.de, used under the German Geodata Use Ordinance,
+  GeoNutzV); for towns in the United States, alerts of the **US National Weather Service**
+  (https://www.weather.gov, public domain). They are shown with their source, shortened and with
+  general advice added by FMG Client; the Deutscher Wetterdienst and the National Weather Service
+  are not responsible for these changes and do not endorse FMG Client. FMG Client is not an official
+  warning service (Terms of Service, section 9 d).
 
 ## 10. Built after other mods' ideas
 
