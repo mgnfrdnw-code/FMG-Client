@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Last updated 21 December 2026 (FMG Client 1.9.1)
+Last updated 22 December 2026 (FMG Client 1.9.2)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -216,7 +216,8 @@ playing" is on, the name of another game running on your PC) are shown to the pe
       you requests or messages. You can report a message or a player's name to the administrators;
       a report includes a copy of the reported message. Messages must respect b). A message can be
       a GIF: one found with the GIF search (section 23), a link to a GIF on a known GIF site, or a
-      GIF you upload yourself (at most 4 MB); the GIF is shown to the friend you send it to.
+      GIF you upload yourself (at most 4 MB); the GIF is shown to the friend you send it to,
+      who can keep it as a favourite and send it on.
       While you type a message, that friend sees "typing...".
    i) Discover. In FMG Client, the Discover tab shows the FMG Client players on the same Minecraft
       server - their names and, for members, the FMG+ badge. You are shown there unless you switch
