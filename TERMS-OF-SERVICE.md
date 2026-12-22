@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Version 1.11, 18 December 2026
+Last updated 21 December 2026 (FMG Client 1.9.1)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
