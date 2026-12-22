@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Last updated 22 December 2026 (FMG Client 1.9.2)
+Last updated 22 December 2026 (FMG Client 1.9.3)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -227,10 +227,12 @@ playing" is on, the name of another game running on your PC) are shown to the pe
    k) Warnings. Where a reported message or name breaches b), an administrator may send you a
       written warning instead of or before another measure. It is shown to you in the launcher and
       in the game until you confirm that you have read it.
-   l) Join World. While you host a world with hosting on and "Friends can join my worlds" is on,
-      your friends who play the same Minecraft version see a Join World button next to your name. It
-      passes the address of your hosted world to their game. You can switch this off at any time
-      under Friends settings or in FMG Client's settings; the address is then no longer passed on.
+   l) Join World. While you host a world with hosting on, the friends you choose under "Who can join
+      my worlds" (all friends or only close friends) see a Join World button next to your name if
+      they play the same Minecraft version. It passes the address of your hosted world to their
+      game. You can change this or choose "Nobody" at any time under Friends settings; the address is
+      then no longer passed on to the others. It still works for someone who already has it, until
+      you close the world.
       Section 5 h) applies.
    m) Emoji and links. Messages can contain emoji (shown with the Twemoji graphics,
       THIRD-PARTY-NOTICES.md) and links. Before a link opens in your browser, the launcher asks you
@@ -552,9 +554,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       Art. 6 (1) (b) GDPR; for reports and moderation Art. 6 (1) (f) GDPR (protecting players, in
       particular minors).
       Your activity can include the name of another game running on your PC, while "Show the game
-      I'm playing" is on (section 7 h), and, while you host a world and "Friends can join my worlds"
-      is on, the address of your hosted world (section 7 l), which is passed only to friends who
-      press Join World and who are online at that moment. Both are held only in the server's memory
+      I'm playing" is on (section 7 h), and, while you host a world, the address of your
+      hosted world (section 7 l), which is passed only to the friends you allow under "Who can join
+      my worlds" and who are online at that moment. Both are held only in the server's memory
       while you are connected and are not stored. The check for a running game happens on your PC;
       only the game's name is transmitted.
    m) FMG+, the Feedback Portal and Dev Insights (sections 6 g, 7 j). Data: your membership (plan,
