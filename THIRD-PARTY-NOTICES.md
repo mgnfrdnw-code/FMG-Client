@@ -1,6 +1,6 @@
 # Third-party notices
 
-For FMG Launcher 1.9.3 / FMG Client 1.9.3.
+For FMG Launcher 1.9.4 / FMG Client 1.9.4.
 
 FMG Client works together with software and content made by other people. This file lists it, with
 its authors, licences and sources. None of it is made by FMG-PLUGINS and none of it is covered by the
@@ -78,7 +78,8 @@ containing only what Clips and the launcher need (Ogg Vorbis is used to turn you
 into the format Minecraft plays). It differs from upstream in five places: a version-information
 resource; one log line in the screen capture (ddagrab) that says when its first frame was taken, to
 line the picture up with the sound; a precise timer in the screen capture, so frames are taken at
-even intervals; one filter of our own, fmghdr (`vf_fmghdr.c`, published with the sources), that
+even intervals; one filter of our own in two versions, fmghdr and fmghdr_d3d11 (`vf_fmghdr.c` and
+`vf_fmghdr_d3d11.c`, published with the sources), that
 turns an HDR desktop into normal colours for HDR clips; and the same kind of log line in the window
 capture (gfxcapture), which is built with Windows Runtime headers from mingw-w64 (public domain,
 published with the sources). It is not packed or compressed.
