@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Last updated 25 December 2026 (FMG Client 1.9.5)
+Last updated 26 December 2026 (FMG Client 1.9.6)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -571,8 +571,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       you see your REWIND. Legal basis: Art. 6 (1) (b) GDPR.
    o) GIFs in messages (section 7 h). Data: the GIF a message carries (its address, or the GIF you
       uploaded, stored with the time and who uploaded it). GIF searches are passed on by the server
-      to KLIPY (klipy.com) with your search words and an identifier made from your account by a
-      one-way hash (not your name or UUID); KLIPY answers with the GIFs found. Purpose: the GIF function you use. Legal basis: Art. 6 (1) (b) GDPR.
+      to KLIPY (klipy.com) with your search words only, without your name, your UUID or any other
+      identifier; KLIPY answers with the GIFs found. Purpose: the GIF function you use. Legal
+      basis: Art. 6 (1) (b) GDPR.
    p) GeoSpotter. Data: your games (the places chosen for them, your guesses, scores, a stake and
       the coins won or lost). The places are chosen by the server from Mapillary's public
       street photos; no data about you is sent to Mapillary for this. Legal basis: Art. 6 (1) (b) GDPR.
@@ -689,8 +690,8 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       obliges us to do so (Art. 6 (1) (c) GDPR) or where it is necessary to investigate a
       taken-over account or misuse and to establish, exercise or defend legal claims (Art. 6 (1)
       (f) GDPR).
-   e) KLIPY receives your GIF search words with the identifier described in section 20 o), as an
-      independent controller; it may process them outside the European Economic Area.
+   e) KLIPY receives your GIF search words (section 20 o), without anything that identifies you, as
+      an independent controller; it may process them outside the European Economic Area.
    f) There are no other recipients. Data is not sold and not passed on for advertising.
 
 
@@ -730,9 +731,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    - Microsoft Edge WebView2 (Microsoft): displays Steam's and Nexus Mods' own pages and the
      GeoSpotter page inside the launcher. What you enter on those pages goes to those services only; the launcher does not
      read it.
-   - GIF sites (KLIPY, and GIF links from giphy.com, tenor.com, imgur.com or Discord): your PC loads
-     a GIF from the site it is on when it is shown in a chat. The GIF search itself runs through
-     the FMG Cosmetics server (section 20 o).
+   - GIF sites (KLIPY, and GIF links from giphy.com, tenor.com, imgur.com or Discord): the GIF
+     search and the GIFs themselves come through the FMG Cosmetics server (section 20 o), so these
+     sites do not see your PC.
    - Mapillary (Meta Platforms Ireland Limited / Meta Platforms, Inc.), OpenFreeMap
      (tiles.openfreemap.org) and unpkg.com: only while you play GeoSpotter. The game's page, shown
      inside the launcher, loads the street photos from Mapillary, the map from OpenFreeMap and the
