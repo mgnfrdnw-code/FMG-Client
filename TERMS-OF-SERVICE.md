@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Last updated 26 December 2026 (FMG Client 1.9.6)
+Last updated 27 December 2026 (FMG Client 1.9.9)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -705,7 +705,10 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
 
    - Microsoft and Mojang (Microsoft Corporation / Mojang AB): sign-in to your Minecraft account
      on Microsoft's own page, the game's files, your profile, skins and capes, and Mojang's public
-     profile service when you add a player's skin to your Skin Locker by name.
+     profile service when you add a player's skin to your Skin Locker by name. While its window is
+     open, the launcher also reads Xbox's public service status about every ten minutes (more often
+     during an outage), to tell you when signing in may fail. Nothing about you or your account is
+     sent with that request.
    - GitHub (GitHub, Inc.): checking for and downloading updates of FMG Client, and the files the
      releases page provides. Google Drive (Google) may additionally be contacted for an update
      information file.
