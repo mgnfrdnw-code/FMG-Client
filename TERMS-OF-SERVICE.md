@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Last updated 31 December 2026 (FMG Client 2.0)
+Last updated 31 December 2026 (FMG Client 2.0, second edition)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -7,11 +7,12 @@ which personal data is processed when FMG Client is used, for what purposes, on 
 for how long, and which rights you have. Part B is information that the law requires us to give you;
 you do not "agree" to it, and it applies whether or not you accept Part A.
 
-"FMG Client" or "the service" means the FMG Launcher (including its Clips recorder, its games and
-tabs for other games that are open only to invited testers), the FMG Client mod for Minecraft (including its beta builds and its builds for
-older Minecraft versions), the FMG Client installer, and the online services that belong to them,
-above all the FMG Cosmetics server. "We", "us" and "the provider" mean FMG-PLUGINS (section 1).
-"You" means the person using FMG Client.
+"FMG Client" or "the service" means the FMG Launcher for Windows, macOS and Linux (including its
+Clips recorder, its games and tabs for other games that are open only to invited testers), the FMG
+Client mod for Minecraft (including its beta builds and its builds for older Minecraft versions),
+the FMG Client installer, and the online services that belong to them, above all the FMG Cosmetics
+server. "We", "us" and "the provider" mean FMG-PLUGINS (section 1). "You" means the person using FMG
+Client. "PC" means the computer you use it on, whether it runs Windows, macOS or Linux.
 
 The FMG Client License (the LICENSE file, also shown in the launcher) governs what you may do with
 the software itself. These Terms govern taking part in the service. Together they form one agreement
@@ -81,8 +82,8 @@ PART A - TERMS OF SERVICE
       strong, unique passwords and the two-step sign-in offered by Microsoft, Steam and Nexus Mods.
       You are responsible for activity carried out through your accounts on your PC unless you are
       not at fault for it.
-   d) Your use of Microsoft, Mojang, Steam, Nexus Mods, Discord, Modrinth and every other third-party
-      service remains subject to that service's own terms, which you must observe.
+   d) Your use of Microsoft, Mojang, Steam, Nexus Mods, Discord, Modrinth and every other
+      third-party service remains subject to that service's own terms, which you must observe.
 
 
 5. ACCEPTABLE USE AND FAIR PLAY
@@ -209,16 +210,16 @@ PART A - TERMS OF SERVICE
       whether they are online. Messages can only be sent between friends, are limited in length and
       number, and are deleted after 30 days. Your status (online, away, do not disturb, invisible)
       and what you are doing (in the launcher; playing FMG Client, with its version and - for public
-      servers only - the server's name; playing a game from another tab; and, while "Show the game I'm
-playing" is on, the name of another game running on your PC) are shown to the people you choose
-      in the settings: everyone who can see you, only your friends, or nobody. "Invisible" shows you
-      as offline. You can block a player: they are removed from your friends and can no longer send
-      you requests or messages. You can report a message or a player's name to the administrators;
-      a report includes a copy of the reported message. Messages must respect b). A message can be
-      a GIF: one found with the GIF search (section 23), a link to a GIF on a known GIF site, or a
-      GIF you upload yourself (at most 4 MB); the GIF is shown to the friend you send it to,
-      who can keep it as a favourite and send it on.
-      While you type a message, that friend sees "typing...".
+      servers only - the server's name; playing a game from another tab; and, while "Show the game
+      I'm playing" is on, the name of another game running on your PC) are shown to the people you
+      choose in the settings: everyone who can see you, only your friends, or nobody. "Invisible"
+      shows you as offline. You can block a player: they are removed from your friends and can no
+      longer send you requests or messages. You can report a message or a player's name to the
+      administrators; a report includes a copy of the reported message. Messages must respect b). A
+      message can be a GIF: one found with the GIF search (section 23), a link to a GIF on a known
+      GIF site, or a GIF you upload yourself (at most 4 MB); the GIF is shown to the friend you send
+      it to, who can keep it as a favourite and send it on. While you type a message, that friend
+      sees "typing...".
    i) Discover. In FMG Client, the Discover tab shows the FMG Client players on the same Minecraft
       server - their names and, for members, the FMG+ badge. You are shown there unless you switch
       "Show me in Discover" off or are invisible.
@@ -230,10 +231,9 @@ playing" is on, the name of another game running on your PC) are shown to the pe
    l) Join World. While you host a world with hosting on, the friends you choose under "Who can join
       my worlds" (all friends or only close friends) see a Join World button next to your name if
       they play the same Minecraft version. It passes the address of your hosted world to their
-      game. You can change this or choose "Nobody" at any time under Friends settings; the address is
-      then no longer passed on to the others. It still works for someone who already has it, until
-      you close the world.
-      Section 5 h) applies.
+      game. You can change this or choose "Nobody" at any time under Friends settings; the address
+      is then no longer passed on to the others. It still works for someone who already has it,
+      until you close the world. Section 5 h) applies.
    m) Emoji and links. Messages can contain emoji (shown with the Twemoji graphics,
       THIRD-PARTY-NOTICES.md) and links. Before a link opens in your browser, the launcher asks you
       to confirm it and shows the address. Links lead to pages of third parties; opening them is at
@@ -244,9 +244,10 @@ playing" is on, the name of another game running on your PC) are shown to the pe
 
    a) What Clips records. While "Record games" is on, Clips keeps the last seconds of the game in
       front of you in a temporary buffer on your PC: the picture of that game and, by default, all
-      sound your PC plays at that time. This can include voices of other people in a voice chat,
-      and music. You can limit the sound to the game only, and you can add your microphone (off by
-      default), under Clips > Settings. Nothing leaves your PC unless you share a clip yourself.
+      sound your PC plays at that time. This can include voices of other people in a voice chat, and
+      music. You can limit the sound to the game only, and you can add your microphone (off by
+      default), under Clips > Settings. In Minecraft, the FMG Client mod can hand the picture to the
+      launcher itself. Nothing leaves your PC unless you share a clip yourself.
    b) Your responsibility for recordings. Recording, keeping or sharing other people's voices,
       names, messages or images can be restricted or prohibited by law where you or they live; in
       some countries, including Germany, recording non-public spoken words of others without their
@@ -321,15 +322,14 @@ playing" is on, the name of another game running on your PC) are shown to the pe
       clips, coins or items are lost, altered or disclosed; and that online services are
       interrupted, attacked or discontinued.
    c) Beta versions are early versions for testing; they may not work, may damage or lose data and
-      may change or be withdrawn at any time. This includes support for Minecraft versions that the
-      launcher marks as "Beta" (currently Minecraft 26.4), which keep their own folder inside the
-      FMGClient folder. The older Minecraft versions FMG Client offers (for
-      example 1.12.2) no longer receive updates from Mojang and may have weaknesses of their own;
-      play them only on servers you trust.
-   d) Your part. You are responsible for protecting your PC and your data: keep Windows and your
-      security software up to date, keep backups of everything that matters to you (worlds, saves,
-      mods, screenshots, clips), use strong passwords and two-step sign-in, and obtain FMG Client
-      only from its official sources (License, section 3).
+      may change or be withdrawn at any time. This includes the FMG Launcher for macOS and Linux,
+      which is currently a beta, and Minecraft versions that the launcher marks as "Beta". The older
+      Minecraft versions FMG Client offers (for example 1.12.2) no longer receive updates from
+      Mojang and may have weaknesses of their own; play them only on servers you trust.
+   d) Your part. You are responsible for protecting your PC and your data: keep your operating
+      system and your security software up to date, keep backups of everything that matters to you
+      (worlds, saves, mods, screenshots, clips), use strong passwords and two-step sign-in, and
+      obtain FMG Client only from its official sources (License, section 3).
    e) If you are not willing to accept the risks described in this section, do not install or use
       FMG Client.
    f) If you discover a security problem, please report it privately to the contact in section
@@ -494,12 +494,12 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    a) Your FMG Cosmetics account. Data: your Minecraft name and unique ID (UUID); the public
       certificate Mojang issues for your account and a signature made with it, used once at sign-in
       to prove which Minecraft account you use; a session for the launcher and the game; your coins
-      and a record of every change to them; the items you obtained (cosmetics, emotes, pets,
-      badges, perks) and the ones you wear; designs you made; outfits you saved; your emote wheel;
-      rounds of games in progress, also those you play with a friend, and what you won or lost in the
-      games per day; your progress in the tasks of the day; notifications for you; when you last
-      played with FMG Client. Purpose: to provide coins, items, games and their display. Legal
-      basis: performance of the Agreement with you (Art. 6 (1) (b) GDPR).
+      and a record of every change to them; the items you obtained (cosmetics, emotes, pets, badges,
+      perks) and the ones you wear; designs you made; outfits you saved; your emote wheel; rounds of
+      games in progress, also those you play with a friend, and what you won or lost in the games
+      per day; your progress in the tasks of the day; notifications for you; when you last played
+      with FMG Client. Purpose: to provide coins, items, games and their display. Legal basis:
+      performance of the Agreement with you (Art. 6 (1) (b) GDPR).
    b) What other players see. Data: what you wear (including uploaded cape and shield pictures,
       your badge and your pet), and, for 30 days after you last played with FMG Client, the fact
       that you use it (the FMG badge next to your name); for three days after you change your skin
@@ -567,9 +567,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       only the game's name is transmitted.
    m) FMG+, the Feedback Portal and Dev Insights (sections 6 g, 7 j). Data: your membership (plan,
       start, end, renewal, who gave it) and its history (started, renewed, cancelled, ended, plan
-      changed, Discover priority switched, Dev Insights read, votes), and your votes and notes in the
-      Feedback Portal. Purpose: providing FMG+ and its benefits, and counting how FMG+ is used, in
-      total, to improve it. Legal basis: Art. 6 (1) (b) GDPR; for the counts Art. 6 (1) (f) GDPR.
+      changed, Discover priority switched, Dev Insights read, votes), and your votes and notes in
+      the Feedback Portal. Purpose: providing FMG+ and its benefits, and counting how FMG+ is used,
+      in total, to improve it. Legal basis: Art. 6 (1) (b) GDPR; for the counts Art. 6 (1) (f) GDPR.
    n) REWIND. In December the launcher shows you your year with FMG Client, made from the data
       described in this section (coins, games, items, friends made, messages sent, emotes played,
       clips shared, months of FMG+; hours played only when telemetry is on). For it the server
@@ -581,8 +581,8 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       identifier; KLIPY answers with the GIFs found. Purpose: the GIF function you use. Legal
       basis: Art. 6 (1) (b) GDPR.
    p) GeoSpotter. Data: your games (the places chosen for them, your guesses, scores, a stake and
-      the coins won or lost). The places are chosen by the server from Mapillary's public
-      street photos; no data about you is sent to Mapillary for this. Legal basis: Art. 6 (1) (b) GDPR.
+      the coins won or lost). The places are chosen by the server from Mapillary's public street
+      photos; no data about you is sent to Mapillary for this. Legal basis: Art. 6 (1) (b) GDPR.
    q) Warnings (section 7 k). Data: the warning's text, who sent it, when, and whether you have
       confirmed it. Legal basis: Art. 6 (1) (f) GDPR (protecting players, in particular minors).
    r) Achievements (section 6 h). Data: which achievements you have unlocked and when, and lifetime
@@ -606,17 +606,17 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       installed. The agreement screen says so, and you can switch it off, or on again, at any time
       under Settings > Launcher > Privacy. FMG Client works exactly the same with telemetry off.
    b) What is collected - and nothing else:
-      - About the installation: the versions of the FMG Launcher, the FMG Client mod, the tab
-        for another game, Minecraft and Fabric Loader; the Windows version, build and language
-        setting; the processor model with its cores and threads; memory in whole gigabytes; the
-        graphics card model, its video memory and its driver version; the size and scaling of your
-        screens; the free space on the drive Minecraft is on; the launcher's settings (the memory
-        given to the game, sounds and their volume, the live background, Streamer Mode, Discord
-        status, automatic updates); the mods installed for Minecraft (their IDs and versions, and
-        whether they are enabled), how many texture packs are enabled and which shader; for invited
-        testers of a tab for another game, whether that game is installed, its build and branch;
-        and how often FMG Client's features
-        are used (plain counts, for example how often Play was pressed or a tab was opened).
+      - About the installation: the versions of the FMG Launcher, the FMG Client mod, the tab for
+        another game, Minecraft and Fabric Loader; the operating system with its version (on Windows
+        also the build) and language setting; the processor model with its cores and threads; memory
+        in whole gigabytes; the graphics card model, its video memory and its driver version; the
+        size and scaling of your screens; the free space on the drive Minecraft is on; the
+        launcher's settings (the memory given to the game, sounds and their volume, the live
+        background, Streamer Mode, Discord status, automatic updates); the mods installed for
+        Minecraft (their IDs and versions, and whether they are enabled), how many texture packs are
+        enabled and which shader; for invited testers of a tab for another game, whether that game
+        is installed, its build and branch; and how often FMG Client's features are used (plain
+        counts, for example how often Play was pressed or a tab was opened).
       - From the game (FMG Client notes these while you play): which of FMG Client's own mods are
         enabled; the Java version and the graphics driver Minecraft reports; the video settings
         (render distance, frame rate limit, VSync, graphics mode, GUI scale, fullscreen); the
@@ -639,11 +639,11 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
         other clients (which client, and how many servers, mods and packs were imported - no
         names); for invited testers, which build of the other game is started.
    c) What is never collected: chats or messages, what you type, keystrokes, screenshots and clips
-      themselves, the content of your files, worlds or saves, passwords, sign-in tokens or keys,
-      the details of your Microsoft, Steam, Nexus Mods or Discord accounts, your browsing history,
-      or other programs on your PC. Before anything is sent, the launcher removes from crash
-      reports and logs the name of your Windows user and of your PC, the folders of your user
-      profile, and anything that looks like a token or a session ID.
+      themselves, the content of your files, worlds or saves, passwords, sign-in tokens or keys, the
+      details of your Microsoft, Steam, Nexus Mods or Discord accounts, your browsing history, or
+      other programs on your PC. Before anything is sent, the launcher removes from crash reports
+      and logs the name of your user account and of your PC, the folders of your user profile, and
+      anything that looks like a token or a session ID.
    d) Linked to your Minecraft account. While the launcher is signed in to FMG Cosmetics,
       telemetry is linked to your Minecraft account (its UUID and name). The link is made with the
       same sign-in that proves which account you use, so nobody else can send telemetry in your
@@ -732,21 +732,23 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
      "Warn me about dangerous weather" is on. The launcher sends the coordinates of that town, about
      every 5 minutes while it is open (more often while a severe warning is active), to receive the
      official warnings for that place.
-   - Steam (Valve Corporation): on a tab for another game (invited testers only) - linking your Steam account on
-     Steam's own page (the launcher receives only your public Steam ID and name), the game's
-     public news, the Steam Workshop and the store page.
-   - Nexus Mods (Black Tree Gaming Ltd.): on a tab for another game (invited testers only) - browsing, and, with your
-     personal API key, installing mods. The key is sent only to Nexus Mods' own interface.
+   - Steam (Valve Corporation): on a tab for another game (invited testers only) - linking your
+     Steam account on Steam's own page (the launcher receives only your public Steam ID and name),
+     the game's public news, the Steam Workshop and the store page.
+   - Nexus Mods (Black Tree Gaming Ltd.): on a tab for another game (invited testers only) -
+     browsing, and, with your personal API key, installing mods. The key is sent only to Nexus Mods'
+     own interface.
    - Microsoft Edge WebView2 (Microsoft): displays Steam's and Nexus Mods' own pages and the
-     GeoSpotter page inside the launcher. What you enter on those pages goes to those services only; the launcher does not
-     read it.
+     GeoSpotter page inside the launcher on Windows. What you enter on those pages goes to those
+     services only; the launcher does not read it. On macOS and Linux the GeoSpotter page opens in
+     your own browser instead.
    - GIF sites (KLIPY, and GIF links from giphy.com, tenor.com, imgur.com or Discord): the GIF
      search and the GIFs themselves come through the FMG Cosmetics server (section 20 o), so these
      sites do not see your PC.
    - Mapillary (Meta Platforms Ireland Limited / Meta Platforms, Inc.), OpenFreeMap
-     (tiles.openfreemap.org) and unpkg.com: only while you play GeoSpotter. The game's page, shown
-     inside the launcher, loads the street photos from Mapillary, the map from OpenFreeMap and the
-     viewer's code from unpkg.com, directly from them.
+     (tiles.openfreemap.org) and unpkg.com: only while you play GeoSpotter. The game's page loads
+     the street photos from Mapillary, the map from OpenFreeMap and the viewer's code from
+     unpkg.com, directly from them.
    - Public file hosts (litterbox.catbox.moe, 0x0.st): only when you share a clip by link and the
      FMG Cosmetics server's clip storage is not available (section 8 c).
    - Discord: Discord Rich Presence communicates only with the Discord application running on
@@ -845,10 +847,11 @@ rights and freedoms, or the processing serves to establish, exercise or defend l
    Connections to the FMG Cosmetics server are encrypted (HTTPS). Sign-in to it is based on a
    signature with the certificate Mojang issues for your account, so that no password is involved
    and nobody can act in your name without your Minecraft sign-in. Sign-in data and keys stored on
-   your PC are encrypted with Windows for your Windows user account. Administrative access to
-   players' data is limited to administrators and is recorded in the sealed security log. These
-   measures reflect what can reasonably be expected of a private project; absolute security cannot
-   be promised (section 10).
+   your PC are encrypted: on Windows with Windows for your Windows user account, on macOS and Linux
+   with a key the launcher creates on your PC and keeps in a file that only your user account may
+   read. Administrative access to players' data is limited to administrators and is recorded in the
+   sealed security log. These measures reflect what can reasonably be expected of a private project;
+   absolute security cannot be promised (section 10).
 
 
 28. INFORMATION STORED ON YOUR PC; CHANGES TO THIS NOTICE
@@ -863,13 +866,13 @@ rights and freedoms, or the processing serves to establish, exercise or defend l
       necessary to provide the functions you expressly request (Section 25 (2) no. 2 TDDDG). For
       telemetry, see section 21 h).
    b) With your settings unchanged, the launcher adds itself to the start-up programs of your own
-      Windows user account and runs in the notification area so that Clips is ready; both can be
-      switched off under Settings > Launcher. On a new installation this is on; an update never
-      switches it back on. On Linux and macOS the same applies to the start-up entry of your user
-      account there.
-   c) Uninstalling. The FMG Launcher can be removed in Windows' Settings (Apps). This removes the
-      launcher, its shortcuts, its start-up entry, its settings and the sign-in data it stores; your
-      worlds, mods, texture packs, screenshots, skins and clips stay where they are. On macOS you
-      remove it by moving the app to the Trash, on Linux with "Uninstall" in the app menu.
+      user account and runs in the notification area so that Clips is ready; both can be switched
+      off in the settings. On a new installation this is on; an update never switches it back on.
+   c) Uninstalling. The FMG Launcher can be removed on Windows under Settings > Apps and on Linux
+      with "Uninstall" in the app menu. This removes the launcher, its shortcuts, its start-up
+      entry, its settings and the sign-in data it stores; your worlds, mods, texture packs,
+      screenshots, skins and clips stay where they are. On macOS you remove it by moving the app to
+      the Trash; its settings stay on your PC then, and so does the sign-in data unless you sign out
+      in the launcher first.
    d) This notice is updated when FMG Client or the law changes. The current version is shown in
       the launcher and published with each release; its number and date are at the top.

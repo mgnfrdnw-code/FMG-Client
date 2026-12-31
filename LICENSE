@@ -1,5 +1,5 @@
 FMG Client License
-Last updated 26 December 2026 (FMG Client 1.9.6)
+Last updated 31 December 2026 (FMG Client 2.0)
 
 Copyright (c) 2026 FMG-PLUGINS. All rights reserved.
 
@@ -25,10 +25,11 @@ lists in detail what you may not do. Please read them carefully.
    a) "The Software" means FMG Client in every form, version and edition in which we make it
       available, now or in future, in particular: the FMG Client mod for Minecraft (including beta
       builds, builds for newer and older Minecraft versions and builds for Legacy Fabric), the FMG
-      Launcher (including its Clips recorder, its games, its event games, its achievements, its FMG
-      Friends and FMG+ pages and its tabs for other games), the FMG Client installer, the companion
-      programs delivered with them (for example the audio helper), the software of the FMG Cosmetics
-      server, and all updates, patches, hotfixes and add-ons to any of these.
+      Launcher for Windows, macOS and Linux (including its Clips recorder, its games, its event
+      games, its achievements, its FMG Friends and FMG+ pages and its tabs for other games), the FMG
+      Client installer, the companion programs delivered with them (for example the audio helper),
+      the software of the FMG Cosmetics server, and all updates, patches, hotfixes and add-ons to
+      any of these.
    b) "The Assets" means everything that was created for the Software and is delivered with it,
       displayed by it or downloaded by it from our servers, in particular: cosmetics, capes, wings,
       halos, horns, hand effects, shields, banner designs, badges, pets, emotes, emote animations
@@ -65,6 +66,8 @@ lists in detail what you may not do. Please read them carefully.
    j) "We", "us" and "FMG-PLUGINS" mean the provider named in section 1 of the Terms. "You" means
       the natural person who uses the Software. Where this License says "including" or "for
       example", the list that follows is not exhaustive.
+   k) "PC" means the computer on which you use the Software, whether it runs Windows, macOS or
+      Linux. Where something applies to one of these systems only, this License says so.
 
 
 2. OWNERSHIP AND RESERVATION OF RIGHTS
@@ -74,8 +77,8 @@ lists in detail what you may not do. Please read them carefully.
       rights, title and interest in them, including all copyrights, rights in computer programs,
       rights in designs and in databases, remain exclusively with FMG-PLUGINS.
    b) No right is transferred to you. You receive only the limited, revocable permission in
-      section 3. All rights that this License does not expressly grant to you are reserved, whether they
-      exist now or arise in future, and whether or not they are known today.
+      section 3. All rights that this License does not expressly grant to you are reserved, whether
+      they exist now or arise in future, and whether or not they are known today.
    c) No permission is granted by implication, by estoppel, by conduct, because something is
       technically possible, or because we did not object to an earlier breach. Our tolerating a
       particular use in an individual case does not permit it for you or for anyone else and does
@@ -261,8 +264,10 @@ lists in detail what you may not do. Please read them carefully.
       password. Sign-in tokens are sent only to Microsoft and Mojang. Signing in to the FMG
       Cosmetics server transmits the public certificate Mojang issues for your account and a
       signature made with it, which proves which Minecraft account you use. Where you use more than
-      one Microsoft account, each account's sign-in is stored on your PC, encrypted with Windows for
-      your Windows user account.
+      one Microsoft account, each account's sign-in is stored on your PC, encrypted. On Windows it
+      is encrypted with Windows for your Windows user account; on macOS and Linux it is encrypted
+      with a key the launcher creates on your PC and keeps in a file that only your user account may
+      read.
    b) Skins and capes. Wearing one of your Minecraft capes and changing your skin (the Skin Locker,
       in the launcher and in the game) is done with Mojang directly, as in the official launcher.
       Your skins are kept in the skins folder next to the game on your PC.
@@ -271,8 +276,7 @@ lists in detail what you may not do. Please read them carefully.
       checks each file against the version FMG Client was tested with, and places it in the game's
       mods folder; a shader loader is downloaded when you first switch a shader on, and e4mc when
       you first host a world. Mods already in your mods folder are not removed. Each Minecraft
-      version FMG Client offers (including the Minecraft 26.4 beta) uses its own folder inside the
-      FMGClient folder.
+      version FMG Client offers uses its own folder inside the FMGClient folder.
    d) Weather and weather warnings. The weather on the Play page's background is looked up only if
       you enter a town under Settings. The launcher then sends that name to Open-Meteo once to find
       the place, and afterwards only the place's coordinates, about every 20 minutes while it is
@@ -294,12 +298,11 @@ lists in detail what you may not do. Please read them carefully.
         can be switched off. Patch notes and Workshop pages are read from Steam's public pages;
         subscribing to Workshop items is carried out by Steam itself.
       - Nexus Mods: browsing needs no account. Installing needs your own Nexus Mods account: the
-        personal API key you paste is stored on your PC, encrypted with Windows for your Windows
-        user account, and is sent only to Nexus Mods' own interface. Downloads use only the routes
-        Nexus Mods itself provides (direct for Premium members, the "Mod Manager Download" button
-        for everyone else) and never a way around them. If you allow it, "Mod Manager Download"
-        links open the launcher; switching this off returns them to the program that handled them
-        before.
+        personal API key you paste is stored on your PC, encrypted as described in a), and is sent
+        only to Nexus Mods' own interface. Downloads use only the routes Nexus Mods itself provides
+        (direct for Premium members, the "Mod Manager Download" button for everyone else) and never
+        a way around them. If you allow it, "Mod Manager Download" links open the launcher;
+        switching this off returns them to the program that handled them before.
       - Pages inside the launcher: Steam's store page and Nexus Mods' pages can be displayed in a
         window inside the launcher (Microsoft Edge WebView2). They are those services' own pages:
         what you enter there, including a sign-in, goes to them only and is not read by the
@@ -318,35 +321,41 @@ lists in detail what you may not do. Please read them carefully.
       anything else about them. Switching the option off stops the check.
    i) Telemetry ("Share telemetry data") is on by default and can be switched off at any time under
       Settings > Launcher > Privacy. While it is on, the launcher sends the FMG Cosmetics server
-      technical data about the installation (versions, Windows, processor, memory, graphics card,
-      screens, free disk space, settings, installed mods, feature counts) and about what happened
-      (starts and ends, crashes and errors, downloads, clip uploads and saved clips as figures -
-      never the clip, and the notes the mod writes in the game: servers joined, frame rates, its own
-      errors). Names of your Windows user and PC, profile folders and anything resembling a token
-      are removed first. Chats, keystrokes, file contents, passwords, tokens, account details and
-      browsing are never collected. The complete and binding description, including retention, legal
-      basis and your rights, is section 21 of the Terms.
+      technical data about the installation (versions, operating system, processor, memory, graphics
+      card, screens, free disk space, settings, installed mods, feature counts) and about what
+      happened (starts and ends, crashes and errors, downloads, clip uploads and saved clips as
+      figures - never the clip, and the notes the mod writes in the game: servers joined, frame
+      rates, its own errors). Names of your user account and PC, profile folders and anything
+      resembling a token are removed first. Chats, keystrokes, file contents, passwords, tokens,
+      account details and browsing are never collected. The complete and binding description,
+      including retention, legal basis and your rights, is section 21 of the Terms.
    j) Streamer Mode (Settings > Launcher) hides the town for the weather, account details and IDs in
       the launcher while you share your screen. It does not change what is transmitted.
    k) Clips. While "Record games" is on and the launcher is running (also in the notification area),
-      Clips records the game that is in front of you: its picture, through Windows' own screen
-      capture, and sound, through Windows' own sound capture. Nothing is read from or inserted into
-      the game, and recording stops shortly after the game leaves the foreground. By default all
-      sound your PC plays is recorded (this can include voice chat and music); you can limit it to
-      the game's own sound, and you can add your microphone, which is off by default (Windows shows
-      when the microphone is in use). Only the last seconds, the clip length you chose, are kept in
-      a buffer on your PC that is overwritten continuously and deleted when recording stops; the
-      save key (F7 unless you change it) saves them as an MP4 in your clips folder. Clips stay on
-      your PC unless you share one by link; nothing is uploaded automatically. Games can be excluded
-      one by one under Clips > Settings. The "Allow it" button there, only when you press it, sets
-      Windows' microphone permission for desktop programs to "allowed" for your own Windows user
-      account and nothing else; Windows' Settings (Privacy > Microphone) can reverse it at any time.
-      Your legal responsibility for what you record and share is set out in section 8 of the Terms.
-   l) Starting with Windows (on by default; Settings > Launcher > Windows). The launcher adds itself
-      to the start-up programs of your own Windows user account (one value under
-      HKEY_CURRENT_USER\...\Run, no administrator rights) and starts hidden in the notification area
-      so that Clips is ready; switching the option off removes that value. "Keep running in the
-      tray" keeps the launcher there when you close its window; its icon's menu ends it.
+      Clips records the game that is in front of you: its picture, through the screen capture of
+      your operating system, and sound, through its sound system. Nothing is read from or inserted
+      into the game. The only exception is Minecraft with FMG Client: there the FMG Client mod can
+      hand the launcher the finished picture of the game and tell it that you pressed the save key;
+      this stays on your PC. Recording stops shortly after the game leaves the foreground. By
+      default all sound your PC plays is recorded (this can include voice chat and music); you can
+      limit it to the game's own sound where your system allows it, and you can add your microphone,
+      which is off by default (Windows and macOS show when it is in use). macOS asks you first
+      whether the launcher may record the screen and use the microphone. Only the last seconds, the
+      clip length you chose, are kept in a buffer on your PC that is overwritten continuously and
+      deleted when recording stops; the save key (F7 unless you change it) saves them as an MP4 in
+      your clips folder. Clips stay on your PC unless you share one by link; nothing is uploaded
+      automatically. Games can be excluded one by one under Clips > Settings. On Windows, the "Allow
+      it" button there, only when you press it, sets Windows' microphone permission for desktop
+      programs to "allowed" for your own Windows user account and nothing else; Windows' Settings
+      (Privacy > Microphone) can reverse it at any time. Your legal responsibility for what you
+      record and share is set out in section 8 of the Terms.
+   l) Starting when you sign in to your PC (on by default; Settings > Start and tray). The launcher
+      adds itself to the start-up programs of your own user account, without administrator rights -
+      on Windows one value under HKEY_CURRENT_USER\...\Run, on macOS one file in
+      Library/LaunchAgents, on Linux one file in your autostart folder - and starts hidden in the
+      notification area so that Clips is ready; switching the option off removes that entry. "Keep
+      running in the tray" keeps the launcher there when you close its window; its icon's menu ends
+      it.
    m) Import from other clients, only when you start it, reads - and never changes - the settings,
       servers and packs of other Minecraft launchers and clients on your PC and copies them into FMG
       Client. Their account files are never opened.
@@ -360,10 +369,10 @@ lists in detail what you may not do. Please read them carefully.
       Minecraft's own server list does: a short, separate status request to the server you play on.
       The server can see these requests like a server-list refresh; nothing is sent over the
       connection you play on. It can be switched off in the Ping mod's settings.
-   q) Language. The launcher and the installer show their texts in English, German, Spanish, French,
-      Polish or Turkish. The language is chosen at the first installation (suggested from your
-      Windows language) and can be changed under Settings > Launcher; it is stored in the launcher's
-      settings file on your PC. Legal texts are provided in English only (section 18 d).
+   q) Language. The launcher and the installer show their texts in English or in one of the other
+      languages the launcher offers. The language is suggested from the language of your operating
+      system and can be changed in the settings; it is stored in the launcher's settings file on
+      your PC. Legal texts are provided in English only (section 18 d).
 
 
 9. UPDATES AND CHANGES
@@ -381,8 +390,9 @@ lists in detail what you may not do. Please read them carefully.
 
    a) The installer and the launcher contain or download works of other people, for example other
       Fabric mods, Fabric API, Fabric Loader's version files, FFmpeg, the LZMA SDK, Microsoft's
-      WebView2 loader and the Twemoji emoji graphics. They are listed, with their authors, licences
-      and sources, in THIRD-PARTY-NOTICES.md.
+      WebView2 loader, the Twemoji emoji graphics and, in the launcher for macOS and Linux, SDL,
+      FreeType, HarfBuzz, Mbed TLS and the Noto and Selawik fonts. They are listed, with their
+      authors, licences and sources, in THIRD-PARTY-NOTICES.md.
    b) Third-party components are not licensed to you by FMG-PLUGINS and are not covered by this
       License. Each remains the property of its authors and is subject exclusively to its own
       licence, which you must observe. Nothing in this License restricts rights that those licences
@@ -444,9 +454,10 @@ lists in detail what you may not do. Please read them carefully.
       installing mods and other content, joining servers, opening links - can expose your PC, your
       data and your accounts to the risks described in section 10 of the Terms. You are responsible
       for securing your PC, keeping backups and protecting your accounts.
-   d) Beta versions of the Software and beta Minecraft versions it offers (currently Minecraft 26.4)
-      are for testing, may not work and may damage or lose data. Older Minecraft versions the
-      Software offers (for example 1.12.2) no longer receive updates from Mojang.
+   d) Beta versions of the Software (currently the FMG Launcher for macOS and Linux) and Minecraft
+      versions the launcher marks as "Beta" are for testing, may not work and may damage or lose
+      data. Older Minecraft versions the Software offers (for example 1.12.2) no longer receive
+      updates from Mojang.
    e) Weather, weather warnings and the advice shown with them are not an official warning service,
       may be late, incomplete, wrong or missing, and must never be relied on for your safety or the
       safety of others. Always follow the official warnings and instructions of the authorities
