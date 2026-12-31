@@ -73,8 +73,8 @@ and PPMd settings longer than 5 bytes are accepted (as 7-Zip itself does).
 
 Clips uses FFmpeg to record games and save clips as MP4, to trim them and for clip thumbnails. The
 installer carries a small build made for FMG Client from the upstream sources - FFmpeg 8.1.2 with
-x264 0.165.3223, nv-codec-headers 12.1.14.0, oneVPL 2023.3.0, libogg 1.3.5 and libvorbis 1.3.7 -
-containing only what Clips and the launcher need (Ogg Vorbis is used to turn your own emote sounds
+x264 0.165.3223, dav1d 1.5.4, nv-codec-headers 12.1.14.0, oneVPL 2023.3.0, libogg 1.3.5 and libvorbis
+1.3.7 - containing only what Clips and the launcher need (Ogg Vorbis is used to turn your own emote sounds
 into the format Minecraft plays). It differs from upstream in five places: a version-information
 resource; one log line in the screen capture (ddagrab) that says when its first frame was taken, to
 line the picture up with the sound; a precise timer in the screen capture, so frames are taken at
@@ -86,6 +86,9 @@ published with the sources). It is not packed or compressed.
 
 - libogg and libvorbis: Copyright (c) Xiph.Org Foundation, **BSD-3-Clause**
   (https://xiph.org/downloads/). Their licence texts are part of the published sources.
+
+- dav1d (plays AV1 clips): Copyright (c) VideoLAN and dav1d authors, **BSD-2-Clause**
+  (https://code.videolan.org/videolan/dav1d). Its licence text is part of the published sources.
 
 - Licence: **GPL-2.0-or-later**. FFmpeg itself is LGPL-2.1-or-later, but this build includes
   libx264 (GPL-2.0-or-later), which makes the whole build GPL. nv-codec-headers and oneVPL are MIT.

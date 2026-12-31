@@ -1,5 +1,5 @@
 FMG Client Terms of Service and Privacy Notice
-Last updated 27 December 2026 (FMG Client 1.9.9)
+Last updated 31 December 2026 (FMG Client 2.0)
 
 This document has two parts. Part A (sections 1 to 17) contains the Terms of Service: the conditions
 under which FMG Client may be used. Part B (sections 18 to 28) is the Privacy Notice: it explains
@@ -158,7 +158,7 @@ PART A - TERMS OF SERVICE
       launcher soundtrack and badge, and more friend slots). FMG+ cannot be bought yet ("coming
       soon"); at present administrators give it free of charge, for a set time or without an end
       date, and may end a membership they gave. Before FMG+ can be bought, you will be shown the
-      price (planned: 9.99 EUR a month or 99.99 EUR a year), the payment provider, how the
+      price (planned: 3.99 EUR a month or 44.99 EUR a year), the payment provider, how the
       membership renews and how it is cancelled, and your statutory right of withdrawal, and nothing
       is bought unless you agree to those terms separately. A cancelled membership stays active
       until the end of the period already running. Items only members can use can be used while the
@@ -495,15 +495,19 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
       certificate Mojang issues for your account and a signature made with it, used once at sign-in
       to prove which Minecraft account you use; a session for the launcher and the game; your coins
       and a record of every change to them; the items you obtained (cosmetics, emotes, pets,
-      badges, perks) and the ones you wear; designs you made; your emote wheel; rounds of games in
-      progress and what you won or lost in the games per day; notifications for you; when you last
+      badges, perks) and the ones you wear; designs you made; outfits you saved; your emote wheel;
+      rounds of games in progress, also those you play with a friend, and what you won or lost in the
+      games per day; your progress in the tasks of the day; notifications for you; when you last
       played with FMG Client. Purpose: to provide coins, items, games and their display. Legal
       basis: performance of the Agreement with you (Art. 6 (1) (b) GDPR).
    b) What other players see. Data: what you wear (including uploaded cape and shield pictures,
       your badge and your pet), and, for 30 days after you last played with FMG Client, the fact
       that you use it (the FMG badge next to your name); for three days after you change your skin
       with FMG Client, the textures.minecraft.net address of that skin, so that FMG Client players
-      see the new skin at once. Recipients: other FMG Client players who meet you on any server.
+      see the new skin at once. Your profile in the launcher shows since when you are with FMG
+      Client, your latest achievements and, as far as you leave them switched on, your playtime and
+      your game results, to the people you choose in its settings. Recipients: other FMG Client
+      players who meet you on any server, and those who may open your profile.
       Purpose: displaying cosmetics to others is the core function you use them for. Legal basis:
       Art. 6 (1) (b) GDPR.
    c) Emotes and the live room. While you are on a server, FMG Client keeps a connection to the FMG
@@ -532,7 +536,9 @@ and Section 25 of the German Telecommunications Digital Services Data Protection
    h) Technical connection data. Every request to the FMG Cosmetics server necessarily transmits
       your IP address, the time, the address requested and technical details of the request to our
       hosting provider (section 22). Purpose: delivering the service, protecting it against
-      attacks and overload. Legal basis: Art. 6 (1) (f) GDPR.
+      attacks and overload. Legal basis: Art. 6 (1) (f) GDPR. If an administrator takes your
+      launcher back to an earlier version, a hash of your IP address is stored with your UUID for
+      up to 60 days, or until that ends, so that earlier launchers stay on that version.
    i) Contacting us. If you write to us, we process your message, your e-mail address and what
       you tell us in order to answer and to handle your request. Legal basis: Art. 6 (1) (b) or
       (f) GDPR, and Art. 6 (1) (c) GDPR where we are legally obliged to act on a request.
@@ -859,9 +865,11 @@ rights and freedoms, or the processing serves to establish, exercise or defend l
    b) With your settings unchanged, the launcher adds itself to the start-up programs of your own
       Windows user account and runs in the notification area so that Clips is ready; both can be
       switched off under Settings > Launcher. On a new installation this is on; an update never
-      switches it back on.
+      switches it back on. On Linux and macOS the same applies to the start-up entry of your user
+      account there.
    c) Uninstalling. The FMG Launcher can be removed in Windows' Settings (Apps). This removes the
       launcher, its shortcuts, its start-up entry, its settings and the sign-in data it stores; your
-      worlds, mods, texture packs, screenshots, skins and clips stay where they are.
+      worlds, mods, texture packs, screenshots, skins and clips stay where they are. On macOS you
+      remove it by moving the app to the Trash, on Linux with "Uninstall" in the app menu.
    d) This notice is updated when FMG Client or the law changes. The current version is shown in
       the launcher and published with each release; its number and date are at the top.
