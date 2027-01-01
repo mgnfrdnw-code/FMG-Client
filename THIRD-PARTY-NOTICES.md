@@ -185,7 +185,8 @@ pictures and for encrypted connections. The launcher for Windows contains none o
   All Rights Reserved. Selawik is a trademark of Microsoft Corporation in the United States and/or
   other countries.
 - The fonts were changed only in form: split into the letters each language needs. They stay under the
-  SIL Open Font License and are not sold.
+  SIL Open Font License and are not sold. Because Selawik is a reserved font name, the parts made from
+  it are called "FMG UI" in the launcher.
 - The licence texts are in section 12.
 
 ## 6. Mods the launcher downloads for you (not carried)
